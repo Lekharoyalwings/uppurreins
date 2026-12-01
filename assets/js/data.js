@@ -917,23 +917,23 @@ const FAQS = [
 const WHOLESALE_TIERS = [
   {
     category: "Heirloom Quilts & Reversible Throws",
-    minOrder: "10 Pieces (Twill weave with organic cotton yarns, naturally dyed)",
+    minOrder: "50–90 Pieces (Twill weave with organic cotton yarns, naturally dyed)",
     discount: "Kids Throw: ₹1,290 (€35) | Adult Throw: ₹1,750 (€52) | Kids Quilt: ₹4,890 (€75) | Adult Quilt: ₹6,990 (€125)",
     packaging: "Cotton tote bag & eco certification card",
     leadTime: "Handcrafted to order • 10-14 days"
   },
   {
     category: "Handcrafted Coconut Milk 3D Soaps",
-    minOrder: "30 Bars (Assorted 120g varieties: Coconut, Banana Leaf, Bamboo Leaf, Moringa Leaf, Papaya Leaf, Tulsi Leaf, Dry Grass, Turmeric)",
+    minOrder: "50–90 Bars (Assorted 120g varieties: Coconut, Banana Leaf, Bamboo Leaf, Moringa Leaf, Papaya Leaf, Tulsi Leaf, Dry Grass, Turmeric)",
     discount: "35% - 45% off retail",
     packaging: "Plastic-free paper band",
     leadTime: "3-5 business days"
   },
   {
     category: "Fresh Pasture Duck Eggs",
-    minOrder: "10 Cartons (Weekly standing order)",
-    discount: "Direct bakery & restaurant rates",
-    packaging: "Molded pulp cartons in clean straw bed",
+    minOrder: "TBD",
+    discount: "Direct wholesale rates",
+    packaging: "Clean golden meadow straw bedding",
     leadTime: "Daily morning collection"
   }
 ];
