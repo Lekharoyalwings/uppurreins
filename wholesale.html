@@ -600,7 +600,7 @@
       <span class="inline-block px-3 py-1 rounded-xl bg-brand-forest/35 border border-brand-forest/50 text-brand-mossLight text-xs uppercase tracking-widest font-semibold mb-4">B2B &amp; Commercial Partnerships</span>
       <h1 class="font-serif text-4xl sm:text-5xl font-bold mb-4 text-brand-cream">Wholesale &amp; Bulk Supply</h1>
       <p class="text-brand-oat/75 text-sm sm:text-base leading-relaxed font-light">
-        Partner with <strong class="text-brand-gold">Purreins Frequency</strong> to source heirloom quilts and throws, handcrafted coconut milk 3D soaps, and fresh pasture duck eggs for your boutique, hotel, or zero-waste store.
+        Partner with <strong class="text-brand-gold">Purreins Frequency</strong> to source heirloom quilts and throws and handcrafted coconut milk 3D soaps for your boutique, hotel, or retail store.
       </p>
     </div>
   </section>
@@ -618,7 +618,7 @@
           <div>
             <h4 class="font-serif font-bold text-brand-gold text-base">B2B &amp; Wholesale Pre-Orders Open (Next Month Dispatch)</h4>
             <p class="text-xs text-brand-oat/80 leading-relaxed mt-0.5">
-              Current farmstead batches are in production and natural curing. Wholesale orders for boutiques, organic stores, and hospitality partners are currently being booked for <strong>first deliveries commencing next month</strong>. Submit your allocation query below to lock in pre-order quantities.
+              Current farmstead batches are in production and natural curing. Wholesale orders for boutiques, retail stores, and hospitality partners are currently being booked for <strong>first deliveries commencing next month</strong>. Submit your allocation query below to lock in pre-order quantities.
             </p>
           </div>
         </div>
@@ -636,7 +636,7 @@
           <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brand-cream">Wholesale Categories</h2>
         </div>
 
-        <div class="grid md:grid-cols-3 gap-6" id="wholesale-tiers-grid">
+        <div class="grid md:grid-cols-2 gap-6 max-w-5xl mx-auto" id="wholesale-tiers-grid">
           <!-- Injected via JS -->
         </div>
       </div>
@@ -663,7 +663,7 @@
                   <i data-lucide="truck" class="w-5 h-5"></i>
                 </div>
                 <div>
-                  <p class="text-xs text-brand-oat/70">Scheduled recurring orders for boutiques, organic stores, and hospitality partners.</p>
+                  <p class="text-xs text-brand-oat/70">Scheduled recurring orders for boutiques, retail stores, and hospitality partners.</p>
                 </div>
               </div>
             </div>
@@ -683,7 +683,7 @@
           <div class="stall-card p-6">
             <span class="text-[10px] font-mono uppercase tracking-[0.2em] text-brand-mossLight font-bold block mb-1">Central Europe / DACH</span>
             <h4 class="font-serif font-bold text-brand-cream text-lg mb-2">Germany &amp; Austria Stockists</h4>
-            <p class="text-xs text-brand-oat/65 mb-4">Direct wholesale inquiries for boutique hotels, zero-waste stores, and organic retailers across Germany and Austria.</p>
+            <p class="text-xs text-brand-oat/65 mb-4">Direct wholesale inquiries for boutique hotels and retail stores across Germany and Austria.</p>
             <a href="mailto:dach@uppurreins.com?subject=Wholesale%20Inquiry%20-%20Germany%20/%20Austria" class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/15 border border-white/20 text-brand-cream px-5 py-2.5 rounded-xl text-xs font-semibold shadow-md transition">
               <i data-lucide="mail" class="w-4 h-4"></i>
               <span>dach@uppurreins.com</span>
@@ -726,8 +726,8 @@
               <div>
                 <label class="block text-xs font-bold text-brand-oat/80 mb-1">Business Type</label>
                 <select id="ws-biz-type" class="w-full px-4 py-2.5 rounded-xl border border-white/15 text-xs focus:outline-none focus:border-brand-mossLight bg-brand-dark/50 text-brand-cream cursor-pointer">
-                  <option value="Organic Retail / Zero Waste">Organic Retail Store / Zero Waste Shop</option>
-                  <option value="Hotel / Spa / Wellness">Boutique Hotel / Spa / Retreat Center</option>
+                  <option value="Retail Store">Retail Store</option>
+                  <option value="Boutique Hotel / Spa">Boutique Hotel / Spa</option>
                   <option value="Corporate / Gifting">Corporate Gifting / Event Planner</option>
                   <option value="Distributor">Regional Goods Distributor</option>
                 </select>
@@ -735,7 +735,7 @@
 
               <div>
                 <label class="block text-xs font-bold text-brand-oat/80 mb-2">Products of Interest (Select All That Apply) *</label>
-                <div class="grid grid-cols-2 sm:grid-cols-3 gap-2 text-xs">
+                <div class="grid grid-cols-2 gap-2 text-xs">
                   <label class="flex items-center gap-2 p-2 rounded-xl bg-brand-dark/40 border border-white/10 cursor-pointer hover:bg-black/60">
                     <input type="checkbox" name="product_interest" value="Handmade Quilts" class="rounded text-brand-forest">
                     <span class="text-brand-oat/80">Heirloom Quilts</span>
@@ -744,16 +744,12 @@
                     <input type="checkbox" name="product_interest" value="Organic Soaps" class="rounded text-brand-forest">
                     <span class="text-brand-oat/80">Handcrafted Soaps</span>
                   </label>
-                  <label class="flex items-center gap-2 p-2 rounded-xl bg-brand-dark/40 border border-white/10 cursor-pointer hover:bg-black/60">
-                    <input type="checkbox" name="product_interest" value="Pasture Duck Eggs" class="rounded text-brand-forest">
-                    <span class="text-brand-oat/80">Duck Eggs</span>
-                  </label>
                 </div>
               </div>
 
               <div>
                 <label class="block text-xs font-bold text-brand-oat/80 mb-1">Estimated Quantity &amp; Delivery Requirements</label>
-                <textarea id="ws-notes" rows="3" placeholder="e.g. 50 heirloom quilts, 60 assorted soap bars, or pasture duck eggs..." class="w-full px-4 py-2.5 rounded-xl border border-white/15 text-xs focus:outline-none focus:border-brand-mossLight bg-brand-dark/50 text-brand-cream"></textarea>
+                <textarea id="ws-notes" rows="3" placeholder="e.g. 50 heirloom quilts, 60 assorted soap bars..." class="w-full px-4 py-2.5 rounded-xl border border-white/15 text-xs focus:outline-none focus:border-brand-mossLight bg-brand-dark/50 text-brand-cream"></textarea>
               </div>
 
               <div class="pt-2">
@@ -794,7 +790,7 @@
   </footer>
 
   <!-- Scripts -->
-  <script src="assets/js/data.js?v=20261201_wholesale_v1"></script>
+  <script src="assets/js/data.js?v=20261201_wholesale_v2"></script>
   <script src="assets/js/cart.js"></script>
   <script src="assets/js/main.js?v=20261127_flagship_modal_v8"></script>
   <script>

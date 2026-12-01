@@ -928,13 +928,6 @@ const WHOLESALE_TIERS = [
     discount: "35% - 45% off retail",
     packaging: "Plastic-free paper band",
     leadTime: "3-5 business days"
-  },
-  {
-    category: "Fresh Pasture Duck Eggs",
-    minOrder: "TBD",
-    discount: "Direct wholesale rates",
-    packaging: "Clean golden meadow straw bedding",
-    leadTime: "Daily morning collection"
   }
 ];
 
