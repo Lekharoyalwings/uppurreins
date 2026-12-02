@@ -1507,6 +1507,21 @@ window.updateSiteLanguageUI = function() {
 
   // 1b. Apply curated exact German copy (data-de) and protect from Google Translate
   document.querySelectorAll('[data-de]').forEach(el => {
+    if (el.tagName === 'TITLE') {
+      if (el.dataset.enOrig === undefined) {
+        el.dataset.enOrig = document.title;
+      }
+      if (lang === 'de') {
+        el.classList.add('notranslate');
+        el.setAttribute('translate', 'no');
+        document.title = el.dataset.de;
+      } else {
+        el.classList.remove('notranslate');
+        el.removeAttribute('translate');
+        document.title = el.dataset.enOrig;
+      }
+      return;
+    }
     if (el.dataset.enOrig === undefined) {
       el.dataset.enOrig = el.innerHTML;
     }
