@@ -61,7 +61,7 @@
     }
   </script>
   <script src="https://unpkg.com/lucide@latest"></script>
-  <link rel="stylesheet" href="assets/css/custom.css?v=20261106_flag_v1">
+  <link rel="stylesheet" href="assets/css/custom.css?v=20261202_unified_nav">
   <style>
     /* Header & Navigation — Transparent Center, Soft Localized Fades Under Logo & Buttons */
     header {
@@ -208,7 +208,7 @@
       top: 96px;
       right: 1.5rem;
       z-index: 60;
-      display: none;
+      display: flex;
       flex-direction: column;
       align-items: flex-end;
       gap: 12px;
@@ -549,7 +549,7 @@
       <div id="book-visit-nav-zone" class="flex items-center gap-3 sm:gap-4 flex-shrink-0">
 
         <!-- Look Button with Green Wooden Signboard Symbol (No border line) -->
-        <a href="visit.html" id="book-visit-btn" class="hidden sm:inline-flex items-center gap-2 bg-brand-forest hover:bg-brand-sage text-[#e2c9a5] px-4 py-2 rounded-lg text-xs font-semibold tracking-wider uppercase shadow-md transition border-0">
+        <a href="visit.html" id="book-visit-btn" class="inline-flex items-center gap-2 bg-brand-forest hover:bg-brand-sage text-[#e2c9a5] px-4 py-2 rounded-lg text-xs font-semibold tracking-wider uppercase shadow-md transition border-0">
           <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M12 2v20" stroke="#8A9E6E" stroke-width="2.2" stroke-linecap="round"/>
             <path d="M4 4.5h12l4 3.5-4 3.5H4a1 1 0 0 1-1-1v-5a1 1 0 0 1 1-1z" fill="#4A5E3A" stroke="#8A9E6E" stroke-width="1.5" stroke-linejoin="round"/>
@@ -559,7 +559,13 @@
           <span class="text-[#e2c9a5]">Look</span>
         </a>
 
-        <!-- Language Flag Switcher (Only active flag shown, other flag falls down like Look button) -->
+        <!-- Cart Button (No border line) -->
+        <button id="header-cart-btn" onclick="window.cart.openDrawer()" class="header-cart-btn relative p-2.5 rounded-lg bg-black/40 hover:bg-brand-forest/30 text-[#e2c9a5] transition border-0" title="Shopping Basket">
+          <i data-lucide="shopping-bag" class="w-5 h-5"></i>
+          <span class="cart-count-badge absolute -top-1 -right-1 w-5 h-5 bg-brand-forest text-[#e2c9a5] text-[10px] font-bold rounded-full items-center justify-center hidden">0</span>
+        </button>
+
+        <!-- Language Flag Switcher (Pushed to the very right end on desktop & mobile) -->
         <div id="header-lang-zone" class="relative inline-flex items-center group notranslate" translate="no">
           <button type="button" id="header-lang-btn" class="inline-flex items-center justify-center bg-brand-forest hover:bg-brand-sage text-[#e2c9a5] px-2.5 py-2 rounded-lg text-xs shadow-md transition border-0 cursor-pointer select-none" title="Language: English (₹ INR)" aria-label="Language Switcher">
             <span class="text-[17px] leading-none select-none">🇬🇧</span>
@@ -570,18 +576,6 @@
             </button>
           </div>
         </div>
-
-
-        <!-- Cart Button (No border line) -->
-        <button id="header-cart-btn" onclick="window.cart.openDrawer()" class="header-cart-btn relative p-2.5 rounded-lg bg-black/40 hover:bg-brand-forest/30 text-[#e2c9a5] transition border-0" title="Shopping Basket">
-          <i data-lucide="shopping-bag" class="w-5 h-5"></i>
-          <span class="cart-count-badge absolute -top-1 -right-1 w-5 h-5 bg-brand-forest text-[#e2c9a5] text-[10px] font-bold rounded-full items-center justify-center hidden">0</span>
-        </button>
-
-        <!-- Mobile/Tablet Menu Button (No border line) -->
-        <button id="mobile-menu-btn" class="sm:hidden p-2.5 rounded-lg bg-black/40 hover:bg-black/60 text-[#e2c9a5] transition border-0">
-          <i data-lucide="menu" class="w-6 h-6"></i>
-        </button>
       </div>
     </div>
   </header>
@@ -923,7 +917,7 @@
       <!-- Scripts -->
   <script src="assets/js/data.js?v=20261201_catalog_v2"></script>
   <script src="assets/js/cart.js"></script>
-  <script src="assets/js/main.js?v=20261127_flagship_modal_v8"></script>
+  <script src="assets/js/main.js?v=20261202_unified_nav"></script>
   <script>
     // Pure 3 Individual Product Categories with Exclusive Hallmarks (NO COMBOS)
     const PRODUCT_HALLMARKS = {

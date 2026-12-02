@@ -738,12 +738,16 @@ button[title="Shopping Basket"]::after {
   }
 }
 
+#mobile-menu-btn {
+  display: none !important;
+}
+
 .apple-vertical-bar {
   position: fixed;
-  top: 96px; /* Positioned directly under Look button */
-  right: 1.5rem;
+  top: 86px; /* Positioned directly under Look button on mobile */
+  right: 1rem;
   z-index: 60;
-  display: none;
+  display: flex !important;
   flex-direction: column;
   align-items: flex-end;
   gap: 12px;
@@ -759,7 +763,9 @@ button[title="Shopping Basket"]::after {
 
 @media (min-width: 640px) {
   .apple-vertical-bar {
-    display: flex;
+    top: 96px;
+    right: 1.5rem;
+    display: flex !important;
   }
 }
 

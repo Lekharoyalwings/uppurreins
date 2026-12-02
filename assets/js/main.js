@@ -695,5 +695,24 @@ function inquireProduct(productName) {
 // Global initialization
 document.addEventListener('DOMContentLoaded', () => {
   setupNavigation();
+
+  // Unified LOOK menu tap support on mobile/touch screens (same dropdown as desktop hover)
+  const bookBtn = document.getElementById('book-visit-btn');
+  const vertBar = document.getElementById('apple-vertical-bar');
+  if (bookBtn && vertBar) {
+    const isTouchOrNarrow = () => window.matchMedia('(hover: none)').matches || window.innerWidth < 768;
+    bookBtn.addEventListener('click', (e) => {
+      if (isTouchOrNarrow()) {
+        e.preventDefault();
+        vertBar.classList.toggle('nav-open');
+      }
+    });
+    document.addEventListener('click', (e) => {
+      if (!vertBar.contains(e.target) && !bookBtn.contains(e.target)) {
+        vertBar.classList.remove('nav-open');
+      }
+    });
+  }
+
   if (window.lucide) lucide.createIcons();
 });
