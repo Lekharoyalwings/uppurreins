@@ -26,8 +26,14 @@
   </url>
   <url>
     <loc>https://uppurreins.com/blog</loc>
-    <lastmod>2026-09-17</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://uppurreins.com/journal-12-ai-replacement-is-a-good-thing</loc>
+    <lastmod>2026-10-24</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
