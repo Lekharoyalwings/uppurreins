@@ -1129,7 +1129,7 @@ window.SITE_PHRASES_DE = {
 
   // Headings & Taglines
   "Crafted with Earth and Living Soil": "Im Einklang mit Erde und lebendigem Boden gefertigt",
-  "Purreins Frequency, waves of raw & real resources.": "Purreins Frequency, Wellen reiner & wahrhaftiger Naturressourcen.",
+  "Purreins Frequency, waves of raw & real resources.": "Purreins Frequency, Wellen aus naturbelassenen & echten Rohstoffen.",
   "Six Stalls of Living Wellness": "Sechs Stände lebendigen Wohlbefindens",
   "Featured Farm Favorites": "Ausgewählte Hof-Lieblinge",
   "Everything Cultivated from Soil, is Nature.": "Alles, was dem Boden entspringt, ist reine Natur.",
@@ -1160,8 +1160,8 @@ window.SITE_PHRASES_DE = {
   "No offerings matched your query": "Keine Angebote gefunden",
   "100% pure, natural, and organically grown at Purreins Frequency farmstead.": "100% rein, natürlich und ökologisch angebaut auf dem Hofgut Purreins Frequency.",
   "Raw, Unadulterated & 100% Plastic-Free": "Rein, unverfälscht & 100% plastikfrei",
-  "waves of raw & real resources.": "Wellen reiner & wahrhaftiger Naturressourcen.",
-  "raw & real resources": "reine & wahrhaftige Naturressourcen",
+  "waves of raw & real resources.": "Wellen aus naturbelassenen & echten Rohstoffen.",
+  "raw & real resources": "naturbelassene & echte Rohstoffe",
   "raw coconut coir": "reine Kokosfaser",
   "Raw Ilavam Panju": "Reine Ilavam Panju",
   "raw": "rein",
@@ -1248,12 +1248,12 @@ window.I18N_DICTIONARY = {
   de: {
     nav_home: "Startseite",
     nav_shop: "Hofladen",
-    nav_visit: "Schau",
+    nav_visit: "Entdecken",
     nav_journal: "Magazin",
     nav_about: "Über uns",
     nav_wholesale: "Großhandel",
     nav_contact: "Kontakt",
-    nav_book_visit: "Schau",
+    nav_book_visit: "Entdecken",
     cart_title: "Ihr Erntekorb",
     cart_subtotal: "Zwischensumme",
     cart_free_delivery: "Kostenlose Lieferung",
@@ -1397,7 +1397,7 @@ function walkAndTranslateDOM(lang) {
         if (tag === 'script' || tag === 'style' || tag === 'code' || tag === 'noscript') {
           return NodeFilter.FILTER_REJECT;
         }
-        if (node.parentNode.closest('#side-lang-currency-switcher') || node.parentNode.closest('#book-visit-btn')) {
+        if (node.parentNode.closest('#side-lang-currency-switcher') || node.parentNode.closest('#book-visit-btn') || node.parentNode.closest('[data-de]')) {
           return NodeFilter.FILTER_REJECT;
         }
         return NodeFilter.FILTER_ACCEPT;
@@ -1475,6 +1475,22 @@ window.updateSiteLanguageUI = function() {
     renderHeaderLangSwitcher();
   }
 
+  // 1b. Apply curated exact German copy (data-de) and protect from Google Translate
+  document.querySelectorAll('[data-de]').forEach(el => {
+    if (el.dataset.enOrig === undefined) {
+      el.dataset.enOrig = el.innerHTML;
+    }
+    if (lang === 'de') {
+      el.classList.add('notranslate');
+      el.setAttribute('translate', 'no');
+      el.innerHTML = el.dataset.de;
+    } else {
+      el.classList.remove('notranslate');
+      el.removeAttribute('translate');
+      el.innerHTML = el.dataset.enOrig;
+    }
+  });
+
   // 2. Perform DOM phrase translation
   walkAndTranslateDOM(lang);
 
@@ -1498,11 +1514,13 @@ window.updateSiteLanguageUI = function() {
     });
   });
 
-  // 4. The Look button in header: "Look" in English, "Schau" in German with SVG intact
+  // 4. The Look button in header: "Look" in English, "Entdecken" in German with SVG intact
   const bookVisitBtn = document.getElementById('book-visit-btn');
   if (bookVisitBtn) {
     const isDe = (window.currentLang === 'de');
-    const lookText = isDe ? 'Schau' : 'Look';
+    const lookText = isDe ? 'Entdecken' : 'Look';
+    bookVisitBtn.classList.add('notranslate');
+    bookVisitBtn.setAttribute('translate', 'no');
     const span = bookVisitBtn.querySelector('span');
     if (span) {
       span.textContent = lookText;
