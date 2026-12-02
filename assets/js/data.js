@@ -574,6 +574,36 @@ const FARM_VISITS = [
 
 const ALL_BLOG_DISPATCHES = [
   {
+    id: "blog-13-consistency-is-rort",
+    title: "Consistency is rort",
+    category: "Farmstead Lore & Rhythm",
+    date: "Oct 25, 2026",
+    publishAt: "2026-10-25T04:40:00+05:30",
+    readTime: "3 min read",
+    author: "Purreins Frequency",
+    image: "assets/images/blog13_consistency_is_rort.jpg",
+    url: "journal-13-consistency-is-rort.html",
+    excerpt: "Even nature isn’t consistent with its doings. Real growth means staying solid to your ground and shifting practices as your stage changes—rather than following consistency just to tick it on paper.",
+    content: `
+      <p class="text-base sm:text-lg text-[#E2C9A5] font-normal leading-relaxed mb-4">Everyone’s talking about consistency like it’s the only way to hit the milestone. But the thing about consistency is that it’s highly unnatural—even nature isn’t consistent with its doings. The way to a milestone according to nature is to stay solid to your ground with all the changes happening around.</p>
+      <p class="mb-4">Now think of a small seed growing: the seed grows every day, but it’s not all physically visible. Sometimes it grows underground making its roots and foundation strong, and it even changes according to the stage of growth it’s in—when the plant is ready to bear fruits, it doesn’t continue sending out new leaves as usual, instead it sends the energy to sweeten the fruit.</p>
+      <div class="py-3 my-6 pl-5 border-l-2 border-[#D6AB66]/60">
+        <p class="font-serif text-xl sm:text-2xl text-[#D6AB66] italic leading-relaxed">“The same way, a set of practices must be strictly followed until it’s necessary, and then you must change the set of practices to keep real growth happening in real time, rather than trying to follow consistency just to make it tick on paper.”</p>
+      </div>
+      <div class="my-6 p-5 bg-[#4E693B]/10 border border-[#8EB264]/20 rounded-sm font-mono text-xs sm:text-sm tracking-wide">
+        <div class="flex items-start gap-2.5 text-[#E2C9A5]"><span class="text-[#D6AB66] font-bold">✦</span><span>Here at Purreins Frequency, we continue to make a single-flavoured soap until the leaves are dried and readily available, and then we switch to the next available flavour until it grows, and so on with the others.</span></div>
+      </div>
+      <div class="my-6 p-6 bg-[#4E693B]/20 border border-[#8EB264]/30 rounded-sm text-center">
+        <p class="font-serif text-xl sm:text-2xl text-[#E2C9A5] italic mb-3">Seasonal batches, crafted strictly in rhythm with what the farm yields.</p>
+        <a href="shop.html" class="inline-flex items-center gap-2 px-6 py-3 bg-[#4E693B] hover:bg-[#688450] text-[#E2C9A5] text-xs uppercase tracking-widest font-semibold rounded-sm transition">
+          <span>Visit Farm Store</span>
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+    `,
+    tags: ["PurreinsFrequency", "ConsistencyIsRort", "SeasonalRhythm", "RealGrowth", "NaturalCycles", "SmallBatchSoaps"]
+  },
+  {
     id: "blog-12-ai-replacement",
     title: "AI replacement is a good thing?",
     category: "Sustainable AI & Homesteading",
