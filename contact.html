@@ -749,7 +749,7 @@
   <!-- Scripts -->
   <script src="assets/js/data.js?v=20261203_de_contact_v1"></script>
   <script src="assets/js/cart.js"></script>
-  <script src="assets/js/main.js?v=20261202_unified_nav"></script>
+  <script src="assets/js/main.js?v=20261203_forms_v1"></script>
   <script>
     function renderFAQs() {
       const container = document.getElementById('faqs-accordion');
@@ -781,9 +781,39 @@
       }
     }
 
-    function handleContactSubmit(e) {
+    async function handleContactSubmit(e) {
       e.preventDefault();
-      document.getElementById('contact-form').reset();
+      const form = document.getElementById('contact-form');
+      const submitBtn = form ? form.querySelector('button[type="submit"]') : null;
+      const name = (document.getElementById('ct-name')?.value || '').trim();
+      const email = (document.getElementById('ct-email')?.value || '').trim();
+      const subject = (document.getElementById('ct-subject')?.value || '').trim();
+      const message = (document.getElementById('ct-message')?.value || '').trim();
+
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.classList.add('opacity-60', 'cursor-wait');
+      }
+
+      if (typeof window.submitToPurreinsEmail === 'function') {
+        await window.submitToPurreinsEmail({
+          subject: subject ? `[UP Purreins Contact] ${subject}` : `[UP Purreins Contact] Message from ${name || 'Website Visitor'}`,
+          replyTo: email,
+          fields: {
+            Form: 'Contact Page',
+            Name: name,
+            Email: email,
+            Subject: subject || '(No subject)',
+            Message: message
+          }
+        });
+      }
+
+      if (submitBtn) {
+        submitBtn.disabled = false;
+        submitBtn.classList.remove('opacity-60', 'cursor-wait');
+      }
+      if (form) form.reset();
       document.getElementById('ct-success').classList.remove('hidden');
     }
 

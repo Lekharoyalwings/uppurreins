@@ -795,7 +795,7 @@
   <!-- Scripts -->
   <script src="assets/js/data.js"></script>
   <script src="assets/js/cart.js"></script>
-  <script src="assets/js/main.js?v=20261202_unified_nav"></script>
+  <script src="assets/js/main.js?v=20261203_forms_v1"></script>
   <script>
     let guestCount = 2;
     let lastBookingData = null;
@@ -950,6 +950,25 @@
       document.getElementById('conf-datetime').textContent = `${date} at ${time}`;
       document.getElementById('conf-guests').textContent = `${guestCount} Guests`;
       document.getElementById('conf-price').textContent = `INR ${total.toLocaleString('en-IN')}`;
+
+      if (typeof window.submitToPurreinsEmail === 'function') {
+        window.submitToPurreinsEmail({
+          subject: `[UP Purreins Farm Visit] ${tour.title} — ${date} (${guestCount} Guests)`,
+          replyTo: email,
+          fields: {
+            Form: 'Farm Visit Reservation',
+            Experience: tour.title,
+            Date: date,
+            'Time Slot': time,
+            Guests: String(guestCount),
+            'Payable Total': `INR ${total.toLocaleString('en-IN')}`,
+            'Guest Name': name,
+            'Phone / WhatsApp': phone,
+            Email: email || '(Not provided)',
+            'Special Notes': notes || '(None)'
+          }
+        });
+      }
 
       document.getElementById('booking-success-modal').classList.remove('hidden');
     }

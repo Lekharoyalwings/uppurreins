@@ -692,6 +692,36 @@ function inquireProduct(productName) {
   window.open(`https://wa.me/${BRAND_CONFIG.whatsappNumber}?text=${text}`, '_blank');
 }
 
+// Shared form submission helper — delivers all website form inquiries to look@uppurreins.com
+window.submitToPurreinsEmail = async function({ subject, replyTo, fields }) {
+  const targetEmail = (typeof BRAND_CONFIG !== 'undefined' && BRAND_CONFIG.email) ? BRAND_CONFIG.email : 'look@uppurreins.com';
+  const payload = Object.assign({
+    _subject: subject || 'New Website Inquiry — UP Purreins',
+    _template: 'table',
+    _captcha: 'false'
+  }, fields || {});
+  if (replyTo) payload._replyto = replyTo;
+
+  try {
+    const res = await fetch(`https://formsubmit.co/ajax/${encodeURIComponent(targetEmail)}`, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'Accept': 'application/json'
+      },
+      body: JSON.stringify(payload)
+    });
+    if (res.ok) return { ok: true };
+  } catch (err) {
+    console.warn('FormSubmit AJAX fallback to mailto:', err);
+  }
+
+  // Graceful fallback if offline or blocked
+  const lines = Object.entries(fields || {}).map(([k, v]) => `${k}: ${v}`).join('\n');
+  window.location.href = `mailto:${targetEmail}?subject=${encodeURIComponent(subject || 'Website Inquiry')}&body=${encodeURIComponent(lines)}`;
+  return { ok: false, fallback: true };
+};
+
 // Global initialization
 document.addEventListener('DOMContentLoaded', () => {
   setupNavigation();

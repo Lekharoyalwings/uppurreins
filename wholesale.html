@@ -786,7 +786,7 @@
   <!-- Scripts -->
   <script src="assets/js/data.js?v=20261203_de_wholesale_v1"></script>
   <script src="assets/js/cart.js"></script>
-  <script src="assets/js/main.js?v=20261202_unified_nav"></script>
+  <script src="assets/js/main.js?v=20261203_forms_v1"></script>
   <script>
     function renderWholesaleTiers() {
       const isDe = (window.currentLang === 'de');
@@ -848,32 +848,50 @@
     document.addEventListener('DOMContentLoaded', renderWholesaleTiers);
     window.addEventListener('siteLanguageChanged', renderWholesaleTiers);
 
-    function handleWholesaleSubmit(e) {
+    async function handleWholesaleSubmit(e) {
       e.preventDefault();
-      const bizName = document.getElementById('ws-biz-name').value;
-      const contactName = document.getElementById('ws-contact-name').value;
-      const email = document.getElementById('ws-email').value;
-      const phone = document.getElementById('ws-phone').value;
-      const bizType = document.getElementById('ws-biz-type').value;
-      const notes = document.getElementById('ws-notes').value;
+      const form = document.getElementById('wholesale-form');
+      const submitBtn = form ? form.querySelector('button[type="submit"]') : null;
+      const bizName = (document.getElementById('ws-biz-name')?.value || '').trim();
+      const contactName = (document.getElementById('ws-contact-name')?.value || '').trim();
+      const email = (document.getElementById('ws-email')?.value || '').trim();
+      const phone = (document.getElementById('ws-phone')?.value || '').trim();
+      const bizType = document.getElementById('ws-biz-type')?.value || '';
+      const notes = (document.getElementById('ws-notes')?.value || '').trim();
 
       const checkedProducts = Array.from(document.querySelectorAll('input[name="product_interest"]:checked')).map(cb => cb.value);
 
-      let message = `🏢 *New Wholesale Inquiry - ${BRAND_CONFIG.brandName}*\n`;
-      message += `Business: ${bizName} (${bizType})\n`;
-      message += `Contact: ${contactName}\n`;
-      message += `Email: ${email} | Phone: ${phone}\n`;
-      message += `Interests: ${checkedProducts.join(', ') || 'General'}\n`;
-      message += `Notes: ${notes || 'None'}\n`;
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.classList.add('opacity-60', 'cursor-wait');
+      }
+
+      if (typeof window.submitToPurreinsEmail === 'function') {
+        await window.submitToPurreinsEmail({
+          subject: `[UP Purreins Wholesale] Inquiry from ${bizName || contactName || 'Partner'}`,
+          replyTo: email,
+          fields: {
+            Form: 'Wholesale Inquiry',
+            'Business / Brand': bizName,
+            'Contact Person': contactName,
+            Email: email,
+            'Phone / WhatsApp': phone,
+            'Business Type': bizType,
+            'Products of Interest': checkedProducts.join(', ') || 'General',
+            'Quantity & Delivery Notes': notes || '(None)'
+          }
+        });
+      }
+
+      if (submitBtn) {
+        submitBtn.disabled = false;
+        submitBtn.classList.remove('opacity-60', 'cursor-wait');
+      }
 
       const successState = document.getElementById('ws-success-state');
       if (successState) {
         successState.classList.remove('hidden');
       }
-
-      const encoded = encodeURIComponent(message);
-      const whatsappUrl = `https://wa.me/${BRAND_CONFIG.whatsappNumber}?text=${encoded}`;
-      console.log("Wholesale inquiry ready for WhatsApp:", whatsappUrl);
     }
 
     function resetWholesaleForm() {
