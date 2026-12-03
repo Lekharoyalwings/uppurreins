@@ -979,17 +979,29 @@ const FAQS = [
 const WHOLESALE_TIERS = [
   {
     category: "Heirloom Quilts & Reversible Throws",
+    category_de: "Erbstück-Steppdecken & wendbare Plaids",
     minOrder: "50–90 Pieces (Twill weave with organic cotton yarns, naturally dyed)",
+    minOrder_de: "50–90 Stück (Köperbindung aus natürlich gefärbten Bio-Baumwollgarnen)",
     discount: "Kids Throw: ₹1,290 (€35) | Adult Throw: ₹1,750 (€52) | Kids Quilt: ₹4,890 (€75) | Adult Quilt: ₹6,990 (€125)",
+    discount_de: "Kinder-Plaid: 1.290 ₹ (35 €) | Erwachsenen-Plaid: 1.750 ₹ (52 €) | Kinder-Steppdecke: 4.890 ₹ (75 €) | Erwachsenen-Steppdecke: 6.990 ₹ (125 €)",
+    priceLabel_de: "Preise:",
     packaging: "Cotton tote bag & eco certification card",
-    leadTime: "Handcrafted to order • 10-14 days"
+    packaging_de: "Baumwolltasche & Öko-Zertifikatskarte",
+    leadTime: "Handcrafted to order • 10-14 days",
+    leadTime_de: "Auf Bestellung handgefertigt • 10–14 Tage"
   },
   {
     category: "Handcrafted Coconut Milk 3D Soaps",
+    category_de: "Handgefertigte 3D-Seifen aus Kokosmilch",
     minOrder: "50–90 Bars (Assorted 120g varieties: Coconut, Banana Leaf, Bamboo Leaf, Moringa Leaf, Papaya Leaf, Tulsi Leaf, Dry Grass, Turmeric)",
+    minOrder_de: "50–90 Seifenstücke (gemischte 120-g-Sorten: Kokos, Bananenblatt, Bambusblatt, Moringablatt, Papayablatt, Tulsiblatt, Trockengras, Kurkuma)",
     discount: "35% - 45% off retail",
+    discount_de: "35–45 % Rabatt auf den Einzelhandelspreis",
+    priceLabel_de: "Preis:",
     packaging: "Plastic-free paper band",
-    leadTime: "3-5 business days"
+    packaging_de: "Plastikfreies Papierband",
+    leadTime: "3-5 business days",
+    leadTime_de: "3–5 Werktage"
   }
 ];
 
@@ -1135,7 +1147,7 @@ window.SITE_PHRASES_DE = {
   "Home": "Startseite",
   "Farm Store": "Hofladen",
   "Experiences & Visits": "Hoferlebnisse",
-  "Journal": "Magazin",
+  "Journal": "Journal",
   "About": "Über uns",
   "Wholesale": "Großhandel",
   "Contact": "Kontakt",
@@ -1533,6 +1545,21 @@ window.updateSiteLanguageUI = function() {
       el.classList.remove('notranslate');
       el.removeAttribute('translate');
       el.innerHTML = el.dataset.enOrig;
+    }
+  });
+
+  document.querySelectorAll('[data-placeholder-de]').forEach(el => {
+    if (el.dataset.placeholderEn === undefined) {
+      el.dataset.placeholderEn = el.placeholder || '';
+    }
+    if (lang === 'de') {
+      el.classList.add('notranslate');
+      el.setAttribute('translate', 'no');
+      el.placeholder = el.dataset.placeholderDe;
+    } else {
+      el.classList.remove('notranslate');
+      el.removeAttribute('translate');
+      el.placeholder = el.dataset.placeholderEn;
     }
   });
 
