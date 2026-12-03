@@ -490,7 +490,7 @@ const FARM_VISITS = [
     timing: "07:00 – 17:00",
     timing_de: "07:00 – 17:00",
     description: "A small, peaceful 1–2 hour farmstead walk. Explore living soil permaculture beds, see herbal gardens, feed pasture ducks by the water, and enjoy fresh herbal farm hospitality.",
-    description_de: "Ein kleiner, friedlicher 1–2-stündiger Hofrundgang. Erkunden Sie Permakultur-Beete auf lebendigem Boden, Kräutergärten, füttern Sie Weidententen am Teich und genießen Sie frische Kräuter-Gastfreundschaft.",
+    description_de: "Ein kleiner, friedlicher Hofspaziergang von 1–2 Stunden. Erkunden Sie Permakulturbeete mit lebendigem Boden, besuchen Sie Kräutergärten, füttern Sie Weideenten am Wasser und genießen Sie frische Kräuter-Gastfreundschaft vom Hof.",
     included: [
       "1–2 hours guided farmstead immersion (living soil permaculture)",
       "Meet and feed free-roaming pasture ducks by the pond",
@@ -509,7 +509,7 @@ const FARM_VISITS = [
   {
     id: "tour-duckling-meadow",
     title: "Duckling Meadow Experience",
-    title_de: "Entenküken-Wiesen-Erlebnis",
+    title_de: "Erlebnis auf der Entenküken-Wiese",
     duration: "1–2 Hours Visit",
     duration_de: "1–2 Stunden Besuch",
     pricePerPerson: 350,
@@ -522,7 +522,7 @@ const FARM_VISITS = [
     timing: "07:00 – 17:00",
     timing_de: "07:00 – 17:00",
     description: "A gentle 1–2 hour experience with pasture ducks and ducklings in their natural pond habitat. Learn about ethical free-range duck keeping and natural straw nesting.",
-    description_de: "Ein sanftes 1–2-stündiges Erlebnis mit Weidententen und Küken in ihrem natürlichen Teich-Lebensraum. Erfahren Sie mehr über artgerechte Freilandhaltung und natürliche Strohnester.",
+    description_de: "Ein sanftes Erlebnis von 1–2 Stunden mit Weideenten und Entenküken in ihrem natürlichen Lebensraum am Teich. Erfahren Sie mehr über ethische Freilandhaltung von Enten und natürlichen Nestbau mit Stroh.",
     included: [
       "Feed and interact with free-range heritage ducks along wetland reeds",
       "Gentle duckling meadow time and straw nest walk",
@@ -541,7 +541,7 @@ const FARM_VISITS = [
   {
     id: "tour-make-your-own-soap",
     title: "Make Your Own Soap",
-    title_de: "Eigene Seife Herstellen",
+    title_de: "Seife selbst machen",
     duration: "1–2 Hours",
     duration_de: "1–2 Stunden",
     pricePerPerson: 950,
@@ -554,7 +554,7 @@ const FARM_VISITS = [
     timing: "07:00 – 17:00",
     timing_de: "07:00 – 17:00",
     description: "A hands-on 1–2 hour artisanal soapmaking session. Formulate and pour your own custom cold-process coconut milk soap bar using pure cold-pressed coconut oil, fresh coconut milk, farm herbs, and natural earth clays.",
-    description_de: "Ein praktischer 1–2-stündiger Seifensiederkurs. Kreieren und gießen Sie Ihr eigenes kaltgerührtes Stück Kokosmilchseife aus reinen Pflanzenölen, frischer Kokosmilch, Hofkräutern und Naturtonerden.",
+    description_de: "Ein praxisnaher Workshop von 1–2 Stunden zur handwerklichen Seifenherstellung. Entwickeln und gießen Sie Ihr eigenes, individuelles Kokosmilch-Seifenstück im Kaltverfahren – aus reinem, kaltgepresstem Kokosöl, frischer Kokosmilch, Kräutern vom Hof und natürlichen Tonerden.",
     included: [
       "1–2 hours guided hands-on soapmaking session",
       "Formulate your own custom cold-process coconut milk soap bar",
@@ -1279,7 +1279,7 @@ window.I18N_DICTIONARY = {
     nav_home: "Startseite",
     nav_shop: "Hofladen",
     nav_visit: "Entdecken",
-    nav_journal: "Magazin",
+    nav_journal: "Journal",
     nav_about: "Über uns",
     nav_wholesale: "Großhandel",
     nav_contact: "Kontakt",
