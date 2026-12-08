@@ -883,7 +883,7 @@ class CartManager {
                 <i data-lucide="sprout" class="w-8 h-8"></i>
               </div>
               <h4 class="font-serif text-lg font-bold text-[#e2c9a5] mb-1">Your basket is resting</h4>
-              <p class="text-[#cbb89d]/70 text-sm max-w-xs mx-auto mb-6 font-light">Explore our handcrafted soaps, whole herbs, fresh duck eggs, and quilts to fill your basket.</p>
+              <p class="text-[#cbb89d]/70 text-sm max-w-xs mx-auto mb-6 font-light">Explore our heirloom quilts, throws, and handcrafted coconut milk 3D soaps to fill your basket.</p>
               <a href="shop.html" class="inline-flex items-center gap-2 bg-brand-forest text-[#e2c9a5] px-5 py-2.5 rounded-sm text-sm font-medium hover:bg-brand-sage transition border border-brand-mossLight/30">
                 <span>Browse Farm Shop</span>
                 <i data-lucide="arrow-right" class="w-4 h-4"></i>

@@ -1,11 +1,11 @@
 // UP Purreins & Purreins Frequency - Central Data Store
-// Curated pure-living catalog: Heirloom Quilts & Throws, Coconut Milk 3D Soaps & Pasture Duck Eggs
+// Curated pure-living catalog: Heirloom Quilts & Throws and Coconut Milk 3D Soaps
 
 const BRAND_CONFIG = {
   brandName: "UP Purreins",
   companyName: "Purreins Frequency",
   tagline: "Purreins Frequency, waves of raw & real resources.",
-  description: "Handcrafted heirloom quilts and throws with wild silk cotton, 120g coconut milk 3D soaps with sun-dried whole farm leaves, and pasture duck eggs in golden straw.",
+  description: "Handcrafted heirloom quilts and throws with wild silk cotton, and 120g coconut milk 3D soaps with sun-dried whole farm leaves.",
   currency: "INR",
   currencySymbol: "INR ",
   phone: "+91 72042 71822",
@@ -34,8 +34,7 @@ const BRAND_CONFIG = {
 const CATEGORIES = [
   { id: "all", name: "All Offerings", name_de: "Alle Angebote", icon: "sparkles" },
   { id: "quilts", name: "Artisanal Quilt Rolls", name_de: "Handgefertigte Steppdecken", icon: "scissors" },
-  { id: "soaps", name: "Coconut Soaps", name_de: "Kokosseifen", icon: "droplets" },
-  { id: "duck-eggs", name: "Pasture Duck Eggs", name_de: "Weide-Enteneier", icon: "egg" }
+  { id: "soaps", name: "Coconut Soaps", name_de: "Kokosseifen", icon: "droplets" }
 ];
 
 // Master 6 Pastel Colorways Palette & Signature Nature Prints
@@ -269,86 +268,6 @@ const PRODUCTS = [
   },
 
 
-  // PASTURE DUCK EGGS (Small: 6, Medium: 12, Large: 24)
-  {
-    id: "eggs-pasture-duck-6",
-    origin: "Roots from Southern India",
-    origin_de: "Wurzeln aus Südindien",
-    description_de: "Kleine Packung (6 Jumbo-Eier) reichhaltiger, cremiger Enteneier von weißen Pekingenten alter Rasse, die frei entlang von Süßwasser-Feuchtwiesen und Permakultur-Schilfbeeten streifen. Sicher gebettet in sauberem goldenem Wiesenstroh.",
-    unit_de: "Klein • 6 Jumbo-Eier in goldenem Wiesenstroh",
-    badge_de: "Klein • 6 Eier",
-    ingredients_de: "6 frische Eier von freilaufenden Weideenten in goldenem Wiesenstroh.",
-    name: "Pasture Duck Eggs — Small (6 Eggs)",
-    name_de: "Weide-Enteneier – Klein (6 Eier)",
-    category: "duck-eggs",
-    price: 220,
-    priceEUR: 2.50,
-    unit: "Small • 6 Jumbo Eggs in Golden Meadow Straw",
-    badge: "Small • 6 Eggs",
-    badgeType: "featured",
-    rating: 5.0,
-    reviewsCount: 38,
-    image: "assets/images/duck-eggs.jpg",
-    description: "Small pack (6 jumbo eggs) of rich, creamy duck eggs from heritage white Pekin ducks roaming freely along organic permaculture wetland banks. Nestled safely in clean natural golden straw.",
-    ingredients: "6 Free-Range Pasture-Raised Organic Duck Eggs in Straw.",
-    benefits: ["Double the Omega-3 fatty acids and vitamin D of chicken eggs", "Rich golden yolks high in choline for brain health", "Incredible richness for baking and wholesome cooking"],
-    inStock: true,
-    isFeatured: true,
-    wholesaleAvailable: true
-  },
-  {
-    id: "eggs-pasture-duck-12",
-    origin: "Roots from Southern India",
-    origin_de: "Wurzeln aus Südindien",
-    description_de: "Mittlere Packung (12 Jumbo-Eier / ein Dutzend) frischer Weide-Enteneier von unseren weißen Pekingenten im Feuchtgebiet, sorgfältig gepolstert in sauberem goldenem Wiesenstroh.",
-    unit_de: "Mittel • 12 Jumbo-Eier in goldenem Wiesenstroh",
-    badge_de: "Mittel • 12 Eier",
-    ingredients_de: "12 frische Eier von freilaufenden Weideenten in goldenem Wiesenstroh.",
-    name: "Pasture Duck Eggs — Medium (12 Eggs)",
-    name_de: "Weide-Enteneier – Mittel (12 Eier)",
-    category: "duck-eggs",
-    price: 440,
-    priceEUR: 5.00,
-    unit: "Medium • 12 Jumbo Eggs in Golden Meadow Straw",
-    badge: "Medium • 12 Eggs",
-    badgeType: "featured",
-    rating: 5.0,
-    reviewsCount: 24,
-    image: "assets/images/duck-eggs.jpg",
-    description: "Medium pack (12 jumbo eggs / one dozen) of fresh pasture-roaming duck eggs from our white Pekin wetland flock, cushioned carefully in clean golden meadow straw.",
-    ingredients: "12 Free-Range Pasture-Raised Organic Duck Eggs in Straw.",
-    benefits: ["One full dozen dawn-gathered pasture duck eggs", "Deep amber yolks rich in omega-3s, choline, and natural vitamins", "Packed cleanly in compostable golden meadow straw"],
-    inStock: true,
-    isFeatured: true,
-    wholesaleAvailable: true
-  },
-  {
-    id: "eggs-pasture-duck-24",
-    origin: "Roots from Southern India",
-    origin_de: "Wurzeln aus Südindien",
-    description_de: "Große Packung (24 Jumbo-Eier / zwei Dutzend) frischer Weide-Enteneier, sicher gebettet in sauberem goldenem Wiesenstroh. Direkte Morgenernte für eine bewusste Küche und feines Backen.",
-    unit_de: "Groß • 24 Jumbo-Eier in goldenem Wiesenstroh",
-    badge_de: "Groß • 24 Eier",
-    ingredients_de: "24 frische Weide-Enteneier in goldenem Wiesenstroh.",
-    name: "Pasture Duck Eggs — Large (24 Eggs)",
-    name_de: "Weide-Enteneier – Groß (24 Eier)",
-    category: "duck-eggs",
-    price: 950,
-    priceEUR: 10.50,
-    unit: "Large • 24 Jumbo Eggs in Natural Meadow Straw",
-    badge: "Large • 24 Eggs",
-    badgeType: "featured",
-    rating: 5.0,
-    reviewsCount: 19,
-    image: "assets/images/duck-eggs.jpg",
-    description: "Large pack (24 jumbo eggs / two dozen) of fresh pasture-roaming duck eggs nestled securely in clean golden meadow straw. Direct morning harvest for wholesome everyday kitchens and gourmet baking.",
-    ingredients: "24 Free-Range Pasture-Raised Organic Duck Eggs + Natural Golden Straw Bedding.",
-    benefits: ["Direct farm harvest with maximum freshness and richness", "High in natural vitamins A, B12, and healthy fatty acids", "Eco-friendly compostable straw cushioning"],
-    inStock: true,
-    isFeatured: false,
-    wholesaleAvailable: true
-  },
-
   // ARTISANAL QUILT ROLLS & ORGANIC COTTON LINEN (4 Distinct Products)
   {
     id: "quilt-heirloom-kids",
@@ -482,58 +401,26 @@ const FARM_VISITS = [
     duration_de: "1–2 Stunden Besuch",
     pricePerPerson: 450,
     pricePerPersonEUR: 5.00,
-    image: "assets/images/geese-coir-hut.jpg?v=2",
+    image: "assets/images/ilavam-panju-tree.jpg",
     badge: "Farm Walk",
     badge_de: "Hofrundgang",
     days: "Open Every Day",
     days_de: "Täglich geöffnet",
     timing: "07:00 – 17:00",
     timing_de: "07:00 – 17:00",
-    description: "A small, peaceful 1–2 hour farmstead walk. Explore living soil permaculture beds, see herbal gardens, feed pasture ducks by the water, and enjoy fresh herbal farm hospitality.",
-    description_de: "Ein kleiner, friedlicher Hofspaziergang von 1–2 Stunden. Erkunden Sie Permakulturbeete mit lebendigem Boden, besuchen Sie Kräutergärten, füttern Sie Weideenten am Wasser und genießen Sie frische Kräuter-Gastfreundschaft vom Hof.",
+    description: "A small, peaceful 1–2 hour farmstead walk. Explore living soil permaculture beds, see herbal gardens, discover our wild botanicals, and enjoy fresh herbal farm hospitality.",
+    description_de: "Ein kleiner, friedlicher Hofspaziergang von 1–2 Stunden. Erkunden Sie Permakulturbeete mit lebendigem Boden, besuchen Sie Kräutergärten und genießen Sie frische Kräuter-Gastfreundschaft vom Hof.",
     included: [
       "1–2 hours guided farmstead immersion (living soil permaculture)",
-      "Meet and feed free-roaming pasture ducks by the pond",
-      "Interactive whole herbal stem walk",
+      "Interactive whole herbal leaf & botanical walk",
+      "Explore natural sun-drying and closed-loop compost beds",
       "Complimentary fresh farm herbal welcome drink"
     ],
     included_de: [
       "1–2 Stunden geführte Hof-Immersion (Permakultur auf lebendigem Boden)",
-      "Freilaufende Weidententen am Teich treffen und füttern",
       "Interaktiver Kräutergarten-Spaziergang",
+      "Einblick in natürliche Sonnentrocknung & geschlossenen Hofkompost",
       "Kostenloses frisches Kräuter-Willkommensgetränk vom Hof"
-    ],
-    times: ["Morning Slot (07:00 – 09:00)", "Mid-Morning Slot (09:30 – 11:30)", "Midday Slot (12:00 – 14:00)", "Afternoon Slot (14:30 – 16:30)"],
-    times_de: ["Morgenslot (07:00 – 09:00)", "Vormittagsslot (09:30 – 11:30)", "Mittagsslot (12:00 – 14:00)", "Nachmittagsslot (14:30 – 16:30)"]
-  },
-  {
-    id: "tour-duckling-meadow",
-    title: "Duckling Meadow Experience",
-    title_de: "Erlebnis auf der Entenküken-Wiese",
-    duration: "1–2 Hours Visit",
-    duration_de: "1–2 Stunden Besuch",
-    pricePerPerson: 350,
-    pricePerPersonEUR: 3.90,
-    image: "assets/images/duck-family.jpg",
-    badge: "Duckling Meadow",
-    badge_de: "Entenküken-Wiese",
-    days: "Open Every Day",
-    days_de: "Täglich geöffnet",
-    timing: "07:00 – 17:00",
-    timing_de: "07:00 – 17:00",
-    description: "A gentle 1–2 hour experience with pasture ducks and ducklings in their natural pond habitat. Learn about ethical free-range duck keeping and natural straw nesting.",
-    description_de: "Ein sanftes Erlebnis von 1–2 Stunden mit Weideenten und Entenküken in ihrem natürlichen Lebensraum am Teich. Erfahren Sie mehr über ethische Freilandhaltung von Enten und natürlichen Nestbau mit Stroh.",
-    included: [
-      "Feed and interact with free-range heritage ducks along wetland reeds",
-      "Gentle duckling meadow time and straw nest walk",
-      "Complimentary pasture duck eggs to take home",
-      "Peaceful 1–2 hour immersion by the pond reedbeds"
-    ],
-    included_de: [
-      "Freilaufende Erpel & Enten im Schilfgebiet füttern und beobachten",
-      "Sanfte Zeit auf der Kükenwiese & Spaziergang zu Strohnestern",
-      "Kostenlose frische Weiden-Enteneier zum Mitnehmen",
-      "Friedliche 1–2 Stunden Immersion im Schilfgebiet"
     ],
     times: ["Morning Slot (07:00 – 09:00)", "Mid-Morning Slot (09:30 – 11:30)", "Midday Slot (12:00 – 14:00)", "Afternoon Slot (14:30 – 16:30)"],
     times_de: ["Morgenslot (07:00 – 09:00)", "Vormittagsslot (09:30 – 11:30)", "Mittagsslot (12:00 – 14:00)", "Nachmittagsslot (14:30 – 16:30)"]
@@ -929,7 +816,7 @@ const ALL_BLOG_DISPATCHES = [
     content: `
       <p class="text-base sm:text-lg text-[#E2C9A5] font-normal leading-relaxed mb-4">In the world of AI and ultrafast moving times, why is Purreins Frequency going into the forests and living a holistic, convenience-free life?</p>
       <p class="mb-4">Well, turns out, that convenience and speed isn’t the way towards getting healthy.</p>
-      <p class="mb-4">All our plants, all our ducks, all our soaps are made Organically, as in made By Nature, not by intimidating the process of nature. The time needed to do that is the time we use to focus on our human instincts and soul purpose of being on planet earth.</p>
+      <p class="mb-4">All our plants and all our soaps are made Organically, as in made By Nature, not by intimidating the process of nature. The time needed to do that is the time we use to focus on our human instincts and soul purpose of being on planet earth.</p>
       <div class="py-3 my-6 pl-5 border-l-2 border-[#D6AB66]/60 space-y-1.5">
         <p class="font-serif text-xl sm:text-2xl text-[#D6AB66] italic">Sounds spiritual?</p>
         <p class="text-xs sm:text-sm text-[#CBB89D]/80 leading-relaxed">Not quite, not everything that is about Nature and holistic living, has to do with spirituality, most has to do with just existing and being in sync with the elements.</p>
@@ -998,7 +885,7 @@ const FAQS = [
   },
   {
     q: "Can we place bespoke or corporate gifting orders for individual artisanal goods?",
-    a: "Yes! We curate individual bespoke gift selections of our 120g coconut milk 3D soaps, pasture duck eggs, and heirloom silk-cotton quilts in plastic-free packaging for discerning individuals, weddings, and boutique hospitality."
+    a: "Yes! We curate individual bespoke gift selections of our 120g coconut milk 3D soaps and heirloom silk-cotton quilts in plastic-free packaging for discerning individuals, weddings, and boutique hospitality."
   },
   {
     q: "How does Farm Visit booking work?",
@@ -1052,7 +939,7 @@ const MARKET_EVENTS = [
     city: "Kochi",
     venue: "Govt LP School Grounds, Kakkanad",
     timing: "Every Sunday Morning (8:00 AM – 11:00 AM)",
-    focus: "Pasture Duck Eggs, Coconut Milk Soaps, Sun-Cured Leaves",
+    focus: "Coconut Milk Soaps & Heirloom Quilts",
     highlight: "Direct farm-to-table community for health-conscious families",
     status: "Recurring Weekly"
   },
@@ -1072,7 +959,7 @@ const MARKET_EVENTS = [
     city: "Coimbatore",
     venue: "RS Puram / Saibaba Colony",
     timing: "Sundays (7:30 AM – 11:00 AM)",
-    focus: "Duck Eggs, Handcrafted Soaps, Straw Baskets",
+    focus: "Handcrafted Soaps, Heirloom Quilts & Throws",
     highlight: "Kongu region's oldest chemical-free direct farmers collective",
     status: "Recurring Weekly"
   },
@@ -1082,7 +969,7 @@ const MARKET_EVENTS = [
     city: "Pollachi",
     venue: "Anaimalai Foothills & Coconut Groves",
     timing: "Monthly Agro-Tourism Weekends",
-    focus: "Farm Visits, Duck Eggs, Coir Crafts, Soaps",
+    focus: "Farm Visits, Coir Crafts, Soaps",
     highlight: "Agro-tourism experiential market connecting travelers with local soil",
     status: "Monthly Gathering"
   },
@@ -1102,7 +989,7 @@ const MARKET_EVENTS = [
     city: "Salem",
     venue: "Fairlands Community Grounds",
     timing: "Sunday Mornings (7:00 AM – 10:30 AM)",
-    focus: "Pasture Duck Eggs & Cold-Processed Soaps",
+    focus: "Heirloom Quilts & Cold-Processed Soaps",
     highlight: "Direct farmer-to-consumer exchange of organic produce",
     status: "Recurring Weekly"
   },
