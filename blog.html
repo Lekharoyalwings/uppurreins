@@ -604,7 +604,7 @@
           <p class="text-xs sm:text-sm text-brand-oat/75 max-w-md font-light mt-1">Dispatches directly from the forest • Authentic philosophy, intuitive nutrition, and homestead rhythms.</p>
         </div>
         <div class="inline-flex items-center gap-2 text-xs font-mono text-brand-oat/50 uppercase tracking-widest">
-          <span>Starting Fresh</span>
+          <span id="dispatches-count-badge">Starting Fresh</span>
         </div>
       </div>
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="blog-articles-grid">
@@ -634,7 +634,7 @@
   </footer>
 
   <!-- Scripts -->
-  <script src="assets/js/data.js?v=20261209_fresh_start"></script>
+  <script src="assets/js/data.js?v=20261211_daily_445am"></script>
   <script src="assets/js/cart.js"></script>
   <script src="assets/js/main.js?v=20261202_unified_nav"></script>
   <script>
@@ -651,6 +651,8 @@
       const headerReadAllBtn = document.getElementById('header-read-all-btn');
       if (!grid) return;
       if (typeof BLOG_POSTS === 'undefined' || !Array.isArray(BLOG_POSTS) || BLOG_POSTS.length === 0) return;
+      const countBadge = document.getElementById('dispatches-count-badge');
+      if (countBadge) countBadge.textContent = `${BLOG_POSTS.length} ${BLOG_POSTS.length === 1 ? 'Dispatch' : 'Dispatches'} Available`;
 
       const postsToRender = showingAllArticles ? BLOG_POSTS : BLOG_POSTS.slice(0, 3);
 
