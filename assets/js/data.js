@@ -779,7 +779,7 @@ const ALL_BLOG_DISPATCHES = [
     publishAt: "2026-12-12T04:45:00+05:30",
     readTime: "3 min read",
     author: "Purreins Frequency",
-    image: "assets/images/blog2_hard_way.jpg",
+    image: "assets/images/blog2_hard_way.jpg?v=2",
     url: "journal-02-why-are-we-doing-everything-the-hard-way.html",
     excerpt: "In the world of AI and ultrafast moving times, why is Purreins Frequency going into the forests and living a convenience-free life? Convenience and speed isn’t the way towards getting healthy.",
     content: `
@@ -808,7 +808,7 @@ const ALL_BLOG_DISPATCHES = [
     publishAt: "2026-12-11T04:45:00+05:30",
     readTime: "4 min read",
     author: "Purreins Frequency",
-    image: "assets/images/blog1_eating_healthy.jpg",
+    image: "assets/images/blog1_eating_healthy.jpg?v=2",
     url: "journal-01-is-eating-healthy-healthy.html",
     excerpt: "In the world of AI crafting us diet charts, what does eating healthy look like? Eating what is right for your body and your metabolism. Forget the charts, forget the supplements.",
     content: `
