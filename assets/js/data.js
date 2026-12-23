@@ -461,6 +461,60 @@ const FARM_VISITS = [
 
 const ALL_BLOG_DISPATCHES = [
   {
+    id: "blog-16-comfort-is-the-key",
+    title: "Comfort is the key",
+    category: "Mindful Living & Balance",
+    date: "Dec 25, 2026",
+    publishAt: "2026-12-25T04:45:00+05:30",
+    readTime: "2 min read",
+    author: "Purreins Frequency",
+    image: "assets/images/blog16_comfort_is_the_key.jpg",
+    url: "journal-16-comfort-is-the-key.html",
+    excerpt: "Out there is an untrue rage about grinding with no breaks, but the only way to make it is to grind a bit, rest a bit, break a bit—and find your own balance of comfort and exploration.",
+    content: `
+      <p class="text-base sm:text-lg text-[#E2C9A5] font-normal leading-relaxed mb-4">Out there is an untrue rage about grinding all day all night until you make it and don’t rest until you make it and no breaks until you make it, but the only way to make it is to grind a bit, rest a bit, break a bit.</p>
+      <p class="mb-4">You need to find your comfort and percentile it according to your personal being. It cannot be curated with comparison to anyone else’s. It needs to be personalised, and the only way to do that is to try and try until you find your comfort.</p>
+      <div class="py-3 my-6 pl-5 border-l-2 border-[#D6AB66]/60">
+        <p class="font-serif text-xl sm:text-2xl text-[#D6AB66] italic leading-relaxed">“Yes do it from your comfort zone, yes do it from home, yes do it from convenience but also, go out, be explorative, do experiments; finding comfort in doing both of these at balance is the key.”</p>
+      </div>
+      <div class="my-6 p-6 bg-[#4E693B]/20 border border-[#8EB264]/30 rounded-sm text-center">
+        <p class="font-serif text-xl sm:text-2xl text-[#E2C9A5] italic mb-3">Heirloom organic cotton comfort, handcrafted for slow mornings and deep rest.</p>
+        <a href="shop.html" class="inline-flex items-center gap-2 px-6 py-3 bg-[#4E693B] hover:bg-[#688450] text-[#E2C9A5] text-xs uppercase tracking-widest font-semibold rounded-sm transition">
+          <span>Explore Heirloom Quilts</span>
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+    `,
+    tags: ["PurreinsFrequency", "ComfortIsTheKey", "SlowLiving", "AntiHustle", "MindfulBalance", "RestIsProductive"]
+  },
+  {
+    id: "blog-15-luxury-convenience",
+    title: "Is luxury all about convenience?",
+    category: "Slow Luxury & Living",
+    date: "Dec 24, 2026",
+    publishAt: "2026-12-24T04:45:00+05:30",
+    readTime: "2 min read",
+    author: "Purreins Frequency",
+    image: "assets/images/blog15_luxury_convenience.jpg",
+    url: "journal-15-is-luxury-all-about-convenience.html",
+    excerpt: "True luxury is the freedom to choose between convenience and experience—sweating a bit to harvest carrots from the soil, or ordering them on a grocery app.",
+    content: `
+      <p class="text-base sm:text-lg text-[#E2C9A5] font-normal leading-relaxed mb-4">True luxury is about freedom to choose between convenience and experience. You could spend time, money and sweat a bit to harvest a bunch of carrots, or you could just get it off of a grocery app.</p>
+      <p class="mb-4">Choosing to spend time, money, and sweat out whilst harvesting a bunch of the food, gives one an experience of daily farm routine, but this also doesn’t need one to commit to the routine and do it daily, when the affordability of getting it from the grocery app exists.</p>
+      <div class="py-3 my-6 pl-5 border-l-2 border-[#D6AB66]/60">
+        <p class="font-serif text-xl sm:text-2xl text-[#D6AB66] italic leading-relaxed">“So it is as much about experience as it is about convenience.”</p>
+      </div>
+      <div class="my-6 p-6 bg-[#4E693B]/20 border border-[#8EB264]/30 rounded-sm text-center">
+        <p class="font-serif text-xl sm:text-2xl text-[#E2C9A5] italic mb-3">Honest farmstead craft—choose the experience when you want it.</p>
+        <a href="shop.html" class="inline-flex items-center gap-2 px-6 py-3 bg-[#4E693B] hover:bg-[#688450] text-[#E2C9A5] text-xs uppercase tracking-widest font-semibold rounded-sm transition">
+          <span>Visit Farm Store</span>
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+    `,
+    tags: ["SlowLuxury", "IntentionalLiving", "FarmToTable", "QuietLuxury", "SlowLiving", "PurreinsFrequency"]
+  },
+  {
     id: "blog-14-long-lasting-quality",
     title: "Why choose a long lasting product when you can switch according to trend?",
     category: "Conscious Parenting & Craft",
