@@ -461,6 +461,33 @@ const FARM_VISITS = [
 
 const ALL_BLOG_DISPATCHES = [
   {
+    id: "blog-17-nature-affect-you",
+    title: "How much can nature affect you really?",
+    category: "Nature & Circadian Rhythm",
+    date: "Dec 26, 2026",
+    publishAt: "2026-12-26T04:45:00+05:30",
+    readTime: "2 min read",
+    author: "Purreins Frequency",
+    image: "assets/images/blog17_nature_affect_you.jpg",
+    url: "journal-17-how-much-can-nature-affect-you-really.html",
+    excerpt: "When indoor light, late work hours, and jet lag take over, alarms step in—the real question isn’t how much nature can affect us, but how much a break from nature can.",
+    content: `
+      <p class="text-base sm:text-lg text-[#E2C9A5] font-normal leading-relaxed mb-4">Everything syncs with nature they say—maybe, but what happens when late work hours kick in? When a cranky mood swings in? When jet lag lands in? What role does nature then play?</p>
+      <p class="mb-4">The thing about nature is, it is very effective when we routinely are exposed to natural elements such as sunlight, soil, water bodies and fresh air. When we do not expose ourselves to these regularly, our body cycle changes and it changes according to the exposure to indoor light, temperature, self-discipline. So here come your alarms, reminders, timelines.</p>
+      <div class="py-3 my-6 pl-5 border-l-2 border-[#D6AB66]/60">
+        <p class="font-serif text-xl sm:text-2xl text-[#D6AB66] italic leading-relaxed">“The question should not be about how much nature can really affect us, because nature is the reason we’re here daily, it is really the effect of nature that we’re alive and living—the real question should be, how much a break from nature can really affect us.”</p>
+      </div>
+      <div class="my-6 p-6 bg-[#4E693B]/20 border border-[#8EB264]/30 rounded-sm text-center">
+        <p class="font-serif text-xl sm:text-2xl text-[#E2C9A5] italic mb-3">Stay close to natural elements—sunlight, soil, fresh air, and pure organic craft.</p>
+        <a href="shop.html" class="inline-flex items-center gap-2 px-6 py-3 bg-[#4E693B] hover:bg-[#688450] text-[#E2C9A5] text-xs uppercase tracking-widest font-semibold rounded-sm transition">
+          <span>Visit Farm Store</span>
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+    `,
+    tags: ["CircadianRhythm", "MorningSun", "NatureReset", "Grounding", "SlowLiving", "PurreinsFrequency"]
+  },
+  {
     id: "blog-16-comfort-is-the-key",
     title: "Comfort is the key",
     category: "Mindful Living & Balance",
