@@ -473,7 +473,7 @@ const ALL_BLOG_DISPATCHES = [
     excerpt: "Sitting down with a good friend does 90% of the healing—turning pain into amusement for a few minutes sets the readiness for a real cure.",
     content: `
       <p class="text-base sm:text-lg text-[#E2C9A5] font-normal leading-relaxed mb-4">Of the many ways of healing there is, sitting down with a good friend, does 90% of the healing—why? Because you share a bond with them that you don’t with anyone else, there are references, jokes, codes only the two of you know, and that is also known as humour.</p>
-      <p class="mb-4">Among many advices, comforts, and care a friend offers, there is a hidden humour in all of those small acts, that comes with a side of humour.</p>
+      <p class="mb-4">Among many advices, comforts, and care a friend offers, there is a hidden humour in all of those small acts, that comes with a side of lightness.</p>
       <p class="mb-4">Humour is healing does not mean, we are saying replace meds with stand-up comedy series, we are implying that when the body and mind are relaxed to a point where the emotion of pain and ache can turn into laughter or even amusement for a few minutes, that is setting in the readiness for a cure—be it meds, a big move, acceptance; your body can do amazing things, you just need to push the right keys and you need to do it in the right order.</p>
       <div class="py-3 my-6 pl-5 border-l-2 border-[#D6AB66]/60">
         <p class="font-serif text-xl sm:text-2xl text-[#D6AB66] italic leading-relaxed">“That’s the humour in itself, because finding those keys and that order, requires a bit of an effort, like finding good friends.”</p>
