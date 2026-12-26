@@ -1603,7 +1603,7 @@ window.updateSiteLanguageUI = function() {
       if (el.id === 'book-visit-btn' || el.closest('#book-visit-btn') || el.closest('#book-visit-nav-zone')) {
         return;
       }
-      if (!el.querySelector('img') && !el.classList.contains('header-logo-link') && el.textContent.trim().length > 0) {
+      if (!el.querySelector('img') && !el.querySelector('svg, i[data-lucide]') && !el.classList.contains('header-logo-link') && el.textContent.trim().length > 0) {
         el.textContent = window.t(item.key);
       }
     });
