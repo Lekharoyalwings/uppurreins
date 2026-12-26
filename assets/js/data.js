@@ -461,6 +461,62 @@ const FARM_VISITS = [
 
 const ALL_BLOG_DISPATCHES = [
   {
+    id: "blog-19-humour-is-healing",
+    title: "Humour is healing",
+    category: "Connection & Healing",
+    date: "Dec 28, 2026",
+    publishAt: "2026-12-28T04:45:00+05:30",
+    readTime: "2 min read",
+    author: "Purreins Frequency",
+    image: "assets/images/blog19_humour_is_healing.jpg",
+    url: "journal-19-humour-is-healing.html",
+    excerpt: "Sitting down with a good friend does 90% of the healing—turning pain into amusement for a few minutes sets the readiness for a real cure.",
+    content: `
+      <p class="text-base sm:text-lg text-[#E2C9A5] font-normal leading-relaxed mb-4">Of the many ways of healing there is, sitting down with a good friend, does 90% of the healing—why? Because you share a bond with them that you don’t with anyone else, there are references, jokes, codes only the two of you know, and that is also known as humour.</p>
+      <p class="mb-4">Among many advices, comforts, and care a friend offers, there is a hidden humour in all of those small acts, that comes with a side of humour.</p>
+      <p class="mb-4">Humour is healing does not mean, we are saying replace meds with stand-up comedy series, we are implying that when the body and mind are relaxed to a point where the emotion of pain and ache can turn into laughter or even amusement for a few minutes, that is setting in the readiness for a cure—be it meds, a big move, acceptance; your body can do amazing things, you just need to push the right keys and you need to do it in the right order.</p>
+      <div class="py-3 my-6 pl-5 border-l-2 border-[#D6AB66]/60">
+        <p class="font-serif text-xl sm:text-2xl text-[#D6AB66] italic leading-relaxed">“That’s the humour in itself, because finding those keys and that order, requires a bit of an effort, like finding good friends.”</p>
+      </div>
+      <div class="my-6 p-6 bg-[#4E693B]/20 border border-[#8EB264]/30 rounded-sm text-center">
+        <p class="font-serif text-xl sm:text-2xl text-[#E2C9A5] italic mb-3">Made for slow evenings, warm conversations, and real rest.</p>
+        <a href="shop.html" class="inline-flex items-center gap-2 px-6 py-3 bg-[#4E693B] hover:bg-[#688450] text-[#E2C9A5] text-xs uppercase tracking-widest font-semibold rounded-sm transition">
+          <span>Visit Farm Store</span>
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+    `,
+    tags: ["HumourIsHealing", "GoodFriends", "EmotionalWellness", "LaughterIsMedicine", "SlowLiving", "PurreinsFrequency"]
+  },
+  {
+    id: "blog-18-alignment-balance",
+    title: "Alignment is the balance you need",
+    category: "Alignment & Intentional Living",
+    date: "Dec 27, 2026",
+    publishAt: "2026-12-27T04:45:00+05:30",
+    readTime: "3 min read",
+    author: "Purreins Frequency",
+    image: "assets/images/blog18_alignment_balance.jpg",
+    url: "journal-18-alignment-is-the-balance-you-need.html",
+    excerpt: "Balance goes deeper than work-life or workout-rest. One easy way into alignment is listening to your body and brain—not the noise of the mind.",
+    content: `
+      <p class="text-base sm:text-lg text-[#E2C9A5] font-normal leading-relaxed mb-4">Speaking about balance, the first things that pop up in your mind are, life - work, food - diet, workout - rest, but there’s much more to the reality of alignment than just these surface facts.</p>
+      <p class="mb-4">Alignment is keeping active your masculine - feminine energy, timing indoor - outdoor exposure, living spirituality - reality together, controlling adventure - boundary lines, limiting health - fun, as all the foundation. Thereby making the simple decisions easier to make.</p>
+      <p class="mb-4">On one side, spirituality is trying to make alignment sound like some massive engineering that requires hours of your everyday; on the other side, corporations are trying to supply convenience for you to trade off your freewill; both of which not even close to true alignment.</p>
+      <div class="py-3 my-6 pl-5 border-l-2 border-[#D6AB66]/60">
+        <p class="font-serif text-xl sm:text-2xl text-[#D6AB66] italic leading-relaxed">“One easy way to get into the process of aligning yourself is to start listening to your body and brain (not mind). The more you do that, the more you get to know yourself and the more aligned you become with your life and the direction you want to take it in.”</p>
+      </div>
+      <div class="my-6 p-6 bg-[#4E693B]/20 border border-[#8EB264]/30 rounded-sm text-center">
+        <p class="font-serif text-xl sm:text-2xl text-[#E2C9A5] italic mb-3">Grounded living, honest materials, and everyday balance.</p>
+        <a href="shop.html" class="inline-flex items-center gap-2 px-6 py-3 bg-[#4E693B] hover:bg-[#688450] text-[#E2C9A5] text-xs uppercase tracking-widest font-semibold rounded-sm transition">
+          <span>Visit Farm Store</span>
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+    `,
+    tags: ["Alignment", "IntentionalLiving", "LifeBalance", "BodyBrainWellness", "SlowLiving", "PurreinsFrequency"]
+  },
+  {
     id: "blog-17-nature-affect-you",
     title: "How much can nature affect you really?",
     category: "Nature & Circadian Rhythm",
