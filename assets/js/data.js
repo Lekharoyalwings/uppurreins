@@ -461,6 +461,34 @@ const FARM_VISITS = [
 
 const ALL_BLOG_DISPATCHES = [
   {
+    id: "blog-20-automation-agriculture",
+    title: "Automation in agriculture",
+    category: "Organic AgriTech & Farming",
+    date: "Dec 29, 2026",
+    publishAt: "2026-12-29T04:45:00+05:30",
+    readTime: "2 min read",
+    author: "Purreins Frequency",
+    image: "assets/images/blog20_automation_agriculture.jpg",
+    url: "journal-20-automation-in-agriculture.html",
+    excerpt: "Nature doesn’t wait when you fall sick or step away—and automated agriculture can still be organic. Organic means chemical-free, not manual labor and sweat.",
+    content: `
+      <p class="text-base sm:text-lg text-[#E2C9A5] font-normal leading-relaxed mb-4">As fun as it is to do the whole tilling of the soil, sowing the seeds, watering the plants, cutting down the harvest, timing the processes, it is time-consuming—and even when you miss one of these processes, the whole plantation can be affected.</p>
+      <p class="mb-4">And what I’m referring to here is on days when you fall sick, on days when you are not available to be on the farm, on days when an emergency kicks in—nature doesn’t wait, nature demands continuous care and nurture. And the way to be sure of that even in your absence is bringing in automation, whether in terms of AI or whether in terms of simple machine methodology.</p>
+      <p class="mb-4">Now this might sound modern and it might take some time to set up, but once set up anything that needs looking after will be automated, and all you have to do is supervise the process and direction towards what you need it to do.</p>
+      <div class="py-3 my-6 pl-5 border-l-2 border-[#D6AB66]/60">
+        <p class="font-serif text-xl sm:text-2xl text-[#D6AB66] italic leading-relaxed">“Automated agriculture can also be organic. The word organic does not refer to manual labor and sweat. It refers to chemical-free production and non-toxic cultivation.”</p>
+      </div>
+      <div class="my-6 p-6 bg-[#4E693B]/20 border border-[#8EB264]/30 rounded-sm text-center">
+        <p class="font-serif text-xl sm:text-2xl text-[#E2C9A5] italic mb-3">Chemical-free, non-toxic cultivation—supported by smart rhythms.</p>
+        <a href="shop.html" class="inline-flex items-center gap-2 px-6 py-3 bg-[#4E693B] hover:bg-[#688450] text-[#E2C9A5] text-xs uppercase tracking-widest font-semibold rounded-sm transition">
+          <span>Visit Farm Store</span>
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+    `,
+    tags: ["SmartFarming", "AgriTech", "OrganicFarming", "ChemicalFree", "SustainableFarming", "PurreinsFrequency"]
+  },
+  {
     id: "blog-19-humour-is-healing",
     title: "Humour is healing",
     category: "Connection & Healing",
