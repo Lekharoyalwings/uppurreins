@@ -57,12 +57,12 @@ const ADULT_QUILT_COLORWAYS = [
 ];
 
 const PRODUCTS = [
-  // COLD-PROCESS 3D SOAPS (Sculptural 3D Bubble Cubes • 3x3 rounded spheres all around, wrapped in plain unbranded organic paper stating ONLY the botanical name with NO word 'Soap', tied with seed-flecked cotton thread)
+  // COLD-PROCESS 3D SOAPS (3D Bubble Cubes • 3x3 rounded spheres all around, wrapped in plain unbranded organic paper stating ONLY the botanical name with NO word 'Soap', tied with seed-flecked cotton thread)
   {
     id: "soap-curd",
     origin: "Roots from Southern India",
     origin_de: "Wurzeln aus Südindien",
-    description_de: "Skulpturale 3D-Bubble-Cube-Seife, im Kaltverfahren ausschließlich mit frischem, kaltgepresstem Kokosöl als pflegender Basis hergestellt. Cremiger Elfenbeinton mit abgerundeten Kugeln für eine sanfte Massage beim Baden.",
+    description_de: "3D-Bubble-Cube-Seife, im Kaltverfahren ausschließlich mit frischem, kaltgepresstem Kokosöl als pflegender Basis hergestellt. Cremiger Elfenbeinton mit abgerundeten Kugeln für eine sanfte Massage beim Baden.",
     unit_de: "120 g 3D-Bubble-Cube",
     badge_de: "Cremiges Elfenbein",
     ingredients_de: "Reines kaltgepresstes Kokosöl (Basis).",
@@ -77,7 +77,7 @@ const PRODUCTS = [
     rating: 4.9,
     reviewsCount: 38,
     image: "assets/images/bubble-cube-curd.jpg?v=20261126_no_curd_v2",
-    description: "Sculptural 3D bubble cube soap cold-processed solely with fresh cold-pressed coconut oil as the nourishing base. Creamy ivory tone with rounded bubble spheres that double as a gentle acupressure massage bar. Aged 6 weeks for a rich, skin-softening lather.",
+    description: "3D bubble cube soap cold-processed solely with fresh cold-pressed coconut oil as the nourishing base. Creamy ivory tone with rounded bubble spheres that double as a gentle acupressure massage bar. Aged 6 weeks for a rich, skin-softening lather.",
     ingredients: "Fresh Cold-Pressed Coconut Oil (Base).",
     benefits: ["3D bubble spheres provide a gentle, relaxing skin massage", "Rich lauric acid and plant lipids from cold-pressed coconut oil deeply nourish and soften", "Gentle everyday lather for sensitive skin"],
     inStock: true,
@@ -1210,7 +1210,7 @@ window.SITE_PHRASES_DE = {
   "Visit Our Farm": "Besuchen Sie unseren Hof",
   "The Organic Farm Store": "Der Bio-Hofladen",
   "Heirloom Solid Pastel Quilts & Printed Throws": "Handgefertigte Pastell-Steppdecken & gemusterte Plaids",
-  "The 7 Sculptural 3D Bubble Cubes": "Die 7 skulpturalen 3D-Bubble-Cube-Seifen",
+  "The 7 3D Bubble Cubes": "Die 7 3D-Bubble-Cube-Seifen",
   "Effortless Grip & Acupressure Massage": "Müheloser Griff & Akupressur-Massage",
   "Cold-Processed & Naturally Cured": "Kaltgerührt & natürlich gereift",
   "Earth Harvests & Handcrafted Goods": "Ernte des Bodens & handgemachte Kostbarkeiten",
