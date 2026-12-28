@@ -436,34 +436,7 @@ function openProductModal(productId) {
   const preOrderBtnText = isDe ? 'Vorbestellen (Versand nächsten Monat)' : 'Pre-Order (Ships Next Month)';
   const askBtnTitle = isDe ? 'Frage per WhatsApp stellen' : 'Ask a question via WhatsApp';
 
-  const isAdultQuilt = (product.id === 'quilt-heirloom-individual');
-  const isInitialPurpleAdult = isAdultQuilt && initialColorway && initialColorway.id === 'lavender';
-  const initialModalImg = isInitialPurpleAdult ? 'assets/images/adult-quilt-solid-lavender.jpg?v=2' : product.image;
-
-  // Purple slow-mo video & solid lavender photos ONLY appear when Pastel Lavender is selected on the Adult Quilt (no clouds!)
-  const adultGalleryHTML = isAdultQuilt ? `
-    <div class="grid grid-cols-4 gap-2.5 mt-3 ${isInitialPurpleAdult ? '' : 'hidden'}" id="modal-media-strip">
-      <button type="button" onclick="setModalMedia('video', 'assets/videos/adult-quilt-lavender-slomo.mp4?v=1', this, 'assets/images/adult-quilt-lavender-poster.jpg')" class="modal-media-thumb relative rounded-xl overflow-hidden border-2 border-brand-gold h-16 sm:h-20 bg-black transition">
-        <img src="assets/images/adult-quilt-lavender-poster.jpg" alt="Pastel lavender adult quilt slow-mo video" class="w-full h-full object-cover">
-        <span class="absolute inset-0 flex items-center justify-center bg-black/35">
-          <span class="w-6 h-6 rounded-full bg-brand-gold/90 text-black flex items-center justify-center text-[10px] font-bold shadow">▶</span>
-        </span>
-        <span class="absolute inset-x-0 bottom-0 bg-black/75 text-[9px] font-mono text-brand-gold text-center py-0.5 uppercase">Slow-Mo</span>
-      </button>
-      <button type="button" onclick="setModalMedia('photo', 'assets/images/adult-quilt-solid-lavender.jpg?v=2', this)" class="modal-media-thumb relative rounded-xl overflow-hidden border border-white/15 hover:border-brand-gold/60 h-16 sm:h-20 bg-black transition">
-        <img src="assets/images/adult-quilt-solid-lavender.jpg?v=2" alt="Solid pastel lavender adult quilt folded" class="w-full h-full object-cover">
-        <span class="absolute inset-x-0 bottom-0 bg-black/75 text-[9px] font-mono text-brand-cream text-center py-0.5 uppercase">Folded</span>
-      </button>
-      <button type="button" onclick="setModalMedia('photo', 'assets/images/adult-quilt-lavender-rolled.jpg?v=1', this)" class="modal-media-thumb relative rounded-xl overflow-hidden border border-white/15 hover:border-brand-gold/60 h-16 sm:h-20 bg-black transition">
-        <img src="assets/images/adult-quilt-lavender-rolled.jpg?v=1" alt="Solid pastel lavender adult quilt rolled" class="w-full h-full object-cover">
-        <span class="absolute inset-x-0 bottom-0 bg-black/75 text-[9px] font-mono text-brand-cream text-center py-0.5 uppercase">Rolled</span>
-      </button>
-      <button type="button" onclick="setModalMedia('photo', 'assets/images/adult-quilt-lavender-label.jpg?v=1', this)" class="modal-media-thumb relative rounded-xl overflow-hidden border border-white/15 hover:border-brand-gold/60 h-16 sm:h-20 bg-black transition">
-        <img src="assets/images/adult-quilt-lavender-label.jpg?v=1" alt="Solid pastel lavender adult quilt woven label" class="w-full h-full object-cover">
-        <span class="absolute inset-x-0 bottom-0 bg-black/75 text-[9px] font-mono text-brand-cream text-center py-0.5 uppercase">Detail</span>
-      </button>
-    </div>
-  ` : '';
+  const initialModalImg = product.image;
 
   const body = document.getElementById('product-modal-body');
   body.innerHTML = `
@@ -479,7 +452,6 @@ function openProductModal(productId) {
             </span>
           ` : ''}
         </div>
-        ${adultGalleryHTML}
       </div>
       <div class="lg:col-span-5">
         <div class="flex flex-wrap items-center gap-2 mb-2">
@@ -552,11 +524,6 @@ function openProductModal(productId) {
     document.getElementById('product-modal-card').classList.remove('scale-95');
     document.getElementById('product-modal-card').classList.add('scale-100');
     initModalFabricTouch(fabricMode);
-    // If Adult Quilt opens directly on Pastel Lavender, play its pastel slow-mo video right away
-    if (isInitialPurpleAdult) {
-      const firstThumb = document.querySelector('#modal-media-strip .modal-media-thumb');
-      setModalMedia('video', 'assets/videos/adult-quilt-lavender-slomo.mp4?v=1', firstThumb, 'assets/images/adult-quilt-lavender-poster.jpg');
-    }
   }, 20);
 
   if (window.lucide) lucide.createIcons();
@@ -608,8 +575,6 @@ function selectModalColorway(productId, colorwayId) {
 
   const isDe = (window.currentLang === 'de');
   const isThrow = product.id.includes('throw');
-  const isAdultQuilt = (product.id === 'quilt-heirloom-individual');
-  const isPurpleAdult = (isAdultQuilt && cw.id === 'lavender');
   const cwName = (isDe && cw.name_de) ? cw.name_de : cw.name;
   const cwMotif = (isDe && cw.motif_de) ? cw.motif_de : cw.motif;
 
@@ -624,29 +589,8 @@ function selectModalColorway(productId, colorwayId) {
   const badgeEl = document.getElementById('modal-product-badge');
   const labelEl = document.getElementById('modal-selected-cw-label');
   const noteEl = document.getElementById('modal-cw-spec-note');
-  const mediaStrip = document.getElementById('modal-media-strip');
 
-  if (mediaStrip) {
-    if (isPurpleAdult) {
-      mediaStrip.classList.remove('hidden');
-      const firstThumb = mediaStrip.querySelector('.modal-media-thumb');
-      setModalMedia('video', 'assets/videos/adult-quilt-lavender-slomo.mp4?v=1', firstThumb, 'assets/images/adult-quilt-lavender-poster.jpg');
-    } else {
-      mediaStrip.classList.add('hidden');
-      if (imgEl) {
-        const videoEl = document.getElementById('modal-product-video');
-        const canvasEl = document.getElementById('modal-product-canvas');
-        const hintEl = document.getElementById('modal-touch-hint');
-        if (videoEl) { videoEl.pause(); videoEl.classList.add('hidden'); }
-        if (canvasEl) canvasEl.classList.remove('hidden');
-        if (hintEl) hintEl.classList.remove('hidden');
-        imgEl.src = product.image;
-        if (imgEl.complete && imgEl.naturalWidth && typeof window._modalFabricReload === 'function') {
-          window._modalFabricReload();
-        }
-      }
-    }
-  } else if (imgEl) {
+  if (imgEl) {
     imgEl.src = product.image;
     if (imgEl.complete && imgEl.naturalWidth && typeof window._modalFabricReload === 'function') {
       window._modalFabricReload();
