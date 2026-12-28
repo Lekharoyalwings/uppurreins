@@ -44,7 +44,7 @@ const PASTEL_COLORWAYS = [
   { id: "pink",     name: "Pastel Blush Pink", name_de: "Pastell-Zartrosa", motif: "Gentle Swirls", motif_de: "Sanfte Wirbel", hex: "#E8B9BC", image: "assets/images/lookbook-pink-swirls.jpg" },
   { id: "mint",     name: "Pastel Mint Green", name_de: "Pastell-Minzgrün", motif: "Minimalist Trees", motif_de: "Minimalistische Bäume", hex: "#B8CEB8", image: "assets/images/lookbook-mint-trees.jpg" },
   { id: "peach",    name: "Pastel Peach", name_de: "Pastell-Pfirsich", motif: "Radiant Suns", motif_de: "Strahlende Sonnen", hex: "#E5BA96", image: "assets/images/lookbook-peach-suns.jpg" },
-  { id: "yellow",   name: "Pastel Butter Yellow", name_de: "Pastell-Buttergelb", motif: "Five-Pointed Stars", motif_de: "Fünfzackige Sterne", hex: "#EBD173", image: "assets/images/lookbook-yellow-stars.jpg" }
+  { id: "yellow",   name: "Pastel Butter Yellow", name_de: "Pastell-Buttergelb", motif: "Five-Pointed Stars", motif_de: "Fünfzackige Sterne", hex: "#F2DF99", image: "assets/images/lookbook-yellow-stars.jpg" }
 ];
 
 const ADULT_QUILT_COLORWAYS = [
@@ -53,7 +53,7 @@ const ADULT_QUILT_COLORWAYS = [
   { id: "pink",     name: "Pastel Blush Pink", name_de: "Pastell-Zartrosa", motif: "Solid Pastel", motif_de: "Einfarbig Pastell", hex: "#E8B9BC", image: "assets/images/adult-quilt-solid-blush.jpg" },
   { id: "mint",     name: "Pastel Mint Green", name_de: "Pastell-Minzgrün", motif: "Solid Pastel", motif_de: "Einfarbig Pastell", hex: "#B8CEB8", image: "assets/images/adult-quilt-solid-mint.jpg" },
   { id: "peach",    name: "Pastel Peach", name_de: "Pastell-Pfirsich", motif: "Solid Pastel", motif_de: "Einfarbig Pastell", hex: "#E5BA96", image: "assets/images/adult-quilt-solid-peach.jpg" },
-  { id: "yellow",   name: "Pastel Butter Yellow", name_de: "Pastell-Buttergelb", motif: "Solid Pastel", motif_de: "Einfarbig Pastell", hex: "#EBD173", image: "assets/images/adult-quilt-solid-yellow.jpg" }
+  { id: "yellow",   name: "Pastel Butter Yellow", name_de: "Pastell-Buttergelb", motif: "Solid Pastel", motif_de: "Einfarbig Pastell", hex: "#F2DF99", image: "assets/images/adult-quilt-solid-yellow.jpg" }
 ];
 
 const PRODUCTS = [
@@ -264,7 +264,7 @@ const PRODUCTS = [
     badgeType: "featured",
     rating: 5.0,
     reviewsCount: 16,
-    image: "assets/images/lookbook-lavender-clouds.jpg?v=20261228_v6",
+    image: "assets/images/lookbook-lavender-clouds.jpg?v=20261228_v7",
     colorways: PASTEL_COLORWAYS,
     description: "Handcrafted solid pastel kids cloud quilt (140 × 100 cm) filled with 800g of 100% natural Ilavam Panju (pure silk cotton harvested from Tamizhnad) and encased in an ultra-soft, brushed twill weave with organic cotton yarns, naturally dyed in soothing solid pastel (available in all 6 pastel shades: Pastel Lavender, Pastel Misty Blue-Grey, Pastel Blush Pink, Pastel Mint Green, Pastel Peach, and Pastel Butter Yellow — our quilts are 100% solid pastel, completely unprinted). While the handcrafted quilt itself is not separately certified, the organic cotton fabric it is made from is GOTS and OEKO-TEX Standard 100 certified. Includes a handcrafted cotton tote bag.",
     ingredients: "Natural Ilavam Panju (800g Silk Cotton harvested from Tamizhnad) Filling + Handcrafted with Twill Weave using Naturally Dyed Organic Cotton Yarns, GOTS & OEKO-TEX Certified Organic Cotton Fabric.",
@@ -294,7 +294,7 @@ const PRODUCTS = [
     badgeType: "featured",
     rating: 5.0,
     reviewsCount: 21,
-    image: "assets/images/adult-quilt-solid-mint.jpg?v=20261228_v6",
+    image: "assets/images/adult-quilt-solid-mint.jpg?v=20261228_v7",
     colorways: ADULT_QUILT_COLORWAYS,
     description: "Master solid pastel adult cloud quilt (140 × 222 cm) filled with 1.4kg of 100% natural Ilavam Panju (silk cotton harvested from Tamizhnad) and encased in an ultra-soft, brushed twill weave with organic cotton yarns, naturally dyed in calming solid pastel (available in all 6 pastel shades: Pastel Misty Blue-Grey, Pastel Lavender, Pastel Blush Pink, Pastel Mint Green, Pastel Peach, and Pastel Butter Yellow — our quilts are 100% solid pastel, completely unprinted). While the handcrafted quilt itself is not separately certified, the organic cotton fabric it is made from is GOTS and OEKO-TEX Standard 100 certified. Finished with 100% eco-friendly plastic-free labels and a handcrafted tote carry bag.",
     ingredients: "Natural Ilavam Panju (1.4kg Silk Cotton harvested from Tamizhnad) Filling + Handcrafted with Twill Weave using Naturally Dyed Organic Cotton Yarns, GOTS & OEKO-TEX Certified Organic Cotton Fabric.",
@@ -324,7 +324,7 @@ const PRODUCTS = [
     badgeType: "organic",
     rating: 4.8,
     reviewsCount: 14,
-    image: "assets/images/lookbook-pink-swirls.jpg?v=20261228_v6",
+    image: "assets/images/lookbook-pink-swirls.jpg?v=20261228_v7",
     colorways: PASTEL_COLORWAYS,
     description: "Lightweight, ultra-soft reversible kids throw blanket (140 × 100 cm) crafted in a refined twill weave with organic cotton yarns, naturally dyed: solid pastel brushed cotton on one side and pure white with delicate pastel nature prints on the other side (Pastel Blush Pink with Swirls, Pastel Mint Green with Trees, Pastel Lavender with Clouds, Pastel Misty Blue-Grey with Crescent Moons, Pastel Peach with Suns, and Pastel Butter Yellow with Stars). While the finished throw itself is not separately certified, the organic fabric it is made from is GOTS and OEKO-TEX Standard 100 certified. Includes a handcrafted cotton tote bag.",
     ingredients: "Handcrafted with Twill Weave using Naturally Dyed Organic Cotton Yarns, 100% GOTS & OEKO-TEX Certified Organic Cotton Fabric (Solid Pastel One Side & Printed Other Side).",
@@ -354,7 +354,7 @@ const PRODUCTS = [
     badgeType: "organic",
     rating: 4.9,
     reviewsCount: 18,
-    image: "assets/images/lookbook-mint-trees.jpg?v=20261228_v6",
+    image: "assets/images/lookbook-mint-trees.jpg?v=20261228_v7",
     colorways: PASTEL_COLORWAYS,
     description: "Generous reversible adult throw blanket (140 × 222 cm) crafted in a refined twill weave with organic cotton yarns, naturally dyed: solid pastel brushed cotton on one side and pure white with delicate pastel nature prints on the other side (Pastel Mint Green with Trees, Pastel Misty Blue-Grey with Crescent Moons, Pastel Lavender with Clouds, Pastel Blush Pink with Swirls, Pastel Peach with Suns, and Pastel Butter Yellow with Stars). While the finished throw itself is not separately certified, the organic fabric it is made from is GOTS and OEKO-TEX Standard 100 certified. Includes a handcrafted cotton tote bag.",
     ingredients: "Handcrafted with Twill Weave using Naturally Dyed Organic Cotton Yarns, 100% GOTS & OEKO-TEX Certified Organic Cotton Fabric (Solid Pastel One Side & Printed Other Side).",
