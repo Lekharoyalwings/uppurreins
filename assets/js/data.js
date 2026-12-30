@@ -273,7 +273,7 @@ const PRODUCTS = [
     badgeType: "featured",
     rating: 5.0,
     reviewsCount: 16,
-    image: "assets/images/kids-quilt-lavender.jpg?v=20261228_v12",
+    image: "assets/images/kids-quilt-lavender.jpg?v=20261230_v13",
     colorways: KIDS_QUILT_COLORWAYS,
     description: "Handcrafted solid pastel kids cloud quilt (140 × 100 cm) filled with 800g of 100% natural Ilavam Panju (pure silk cotton harvested from Tamizhnad) and encased in an ultra-soft, brushed twill weave with organic cotton yarns, naturally dyed in soothing solid pastel (available in all 6 pastel shades: Pastel Lavender, Pastel Misty Blue-Grey, Pastel Blush Pink, Pastel Mint Green, Pastel Peach, and Pastel Butter Yellow — our quilts are 100% solid pastel, completely unprinted). While the handcrafted quilt itself is not separately certified, the organic cotton fabric it is made from is GOTS and OEKO-TEX Standard 100 certified. Includes a handcrafted cotton tote bag.",
     ingredients: "Natural Ilavam Panju (800g Silk Cotton harvested from Tamizhnad) Filling + Handcrafted with Twill Weave using Naturally Dyed Organic Cotton Yarns, GOTS & OEKO-TEX Certified Organic Cotton Fabric.",
@@ -303,7 +303,7 @@ const PRODUCTS = [
     badgeType: "featured",
     rating: 5.0,
     reviewsCount: 21,
-    image: "assets/images/adult-quilt-solid-mint.jpg?v=20261228_v12",
+    image: "assets/images/adult-quilt-solid-mint.jpg?v=20261230_v13",
     colorways: ADULT_QUILT_COLORWAYS,
     description: "Master solid pastel adult cloud quilt (140 × 222 cm) filled with 1.4kg of 100% natural Ilavam Panju (silk cotton harvested from Tamizhnad) and encased in an ultra-soft, brushed twill weave with organic cotton yarns, naturally dyed in calming solid pastel (available in all 6 pastel shades: Pastel Misty Blue-Grey, Pastel Lavender, Pastel Blush Pink, Pastel Mint Green, Pastel Peach, and Pastel Butter Yellow — our quilts are 100% solid pastel, completely unprinted). While the handcrafted quilt itself is not separately certified, the organic cotton fabric it is made from is GOTS and OEKO-TEX Standard 100 certified. Finished with 100% eco-friendly plastic-free labels and a handcrafted tote carry bag.",
     ingredients: "Natural Ilavam Panju (1.4kg Silk Cotton harvested from Tamizhnad) Filling + Handcrafted with Twill Weave using Naturally Dyed Organic Cotton Yarns, GOTS & OEKO-TEX Certified Organic Cotton Fabric.",
@@ -333,7 +333,7 @@ const PRODUCTS = [
     badgeType: "organic",
     rating: 4.8,
     reviewsCount: 14,
-    image: "assets/images/lookbook-pink-swirls.jpg?v=20261228_v12",
+    image: "assets/images/lookbook-pink-swirls.jpg?v=20261230_v13",
     colorways: PASTEL_COLORWAYS,
     description: "Lightweight, ultra-soft reversible kids throw blanket (140 × 100 cm) crafted in a refined twill weave with organic cotton yarns, naturally dyed: solid pastel brushed cotton on one side and pure white with delicate pastel nature prints on the other side (Pastel Blush Pink with Swirls, Pastel Mint Green with Trees, Pastel Lavender with Clouds, Pastel Misty Blue-Grey with Crescent Moons, Pastel Peach with Suns, and Pastel Butter Yellow with Stars). While the finished throw itself is not separately certified, the organic fabric it is made from is GOTS and OEKO-TEX Standard 100 certified. Includes a handcrafted cotton tote bag.",
     ingredients: "Handcrafted with Twill Weave using Naturally Dyed Organic Cotton Yarns, 100% GOTS & OEKO-TEX Certified Organic Cotton Fabric (Solid Pastel One Side & Printed Other Side).",
@@ -363,7 +363,7 @@ const PRODUCTS = [
     badgeType: "organic",
     rating: 4.9,
     reviewsCount: 18,
-    image: "assets/images/lookbook-mint-trees.jpg?v=20261228_v12",
+    image: "assets/images/lookbook-mint-trees.jpg?v=20261230_v13",
     colorways: PASTEL_COLORWAYS,
     description: "Generous reversible adult throw blanket (140 × 222 cm) crafted in a refined twill weave with organic cotton yarns, naturally dyed: solid pastel brushed cotton on one side and pure white with delicate pastel nature prints on the other side (Pastel Mint Green with Trees, Pastel Misty Blue-Grey with Crescent Moons, Pastel Lavender with Clouds, Pastel Blush Pink with Swirls, Pastel Peach with Suns, and Pastel Butter Yellow with Stars). While the finished throw itself is not separately certified, the organic fabric it is made from is GOTS and OEKO-TEX Standard 100 certified. Includes a handcrafted cotton tote bag.",
     ingredients: "Handcrafted with Twill Weave using Naturally Dyed Organic Cotton Yarns, 100% GOTS & OEKO-TEX Certified Organic Cotton Fabric (Solid Pastel One Side & Printed Other Side).",
@@ -443,6 +443,61 @@ const FARM_VISITS = [
 ];
 
 const ALL_BLOG_DISPATCHES = [
+  {
+    id: "blog-23-love-ultimate-need",
+    title: "Is love the ultimate need?",
+    category: "Belonging & Reflection",
+    date: "Jan 1, 2027",
+    publishAt: "2027-01-01T04:45:00+05:30",
+    readTime: "2 min read",
+    author: "Purreins Frequency",
+    image: "assets/images/blog23_love_ultimate_need.jpg",
+    url: "journal-23-is-love-the-ultimate-need.html",
+    excerpt: "You will only truly do your job, give attention, or be disciplined in a doing if you love it—and while love is the ultimate, it also comes with responsibilities and practice.",
+    content: `
+      <p class="text-base sm:text-lg text-[#E2C9A5] font-normal leading-relaxed mb-4">Every living beating soul needs a sense of belonging, community, comfort. When an emotion such as love can provide you with all that and more, will that be the ultimate need?</p>
+      <p class="font-serif text-xl sm:text-2xl text-[#E2C9A5] italic mb-4">Maybe.<br>Yes maybe.</p>
+      <div class="py-3 my-6 pl-5 border-l-2 border-[#D6AB66]/60">
+        <p class="font-serif text-xl sm:text-2xl text-[#D6AB66] italic leading-relaxed">“Because you will only truly do your job if you love it, you will only truly give attention if you love something, you will only truly be disciplined in a doing, if you love it. So while love is the ultimate, it also comes with responsibilities, it comes with its own needs, it comes with practice.”</p>
+      </div>
+      <div class="my-6 p-6 bg-[#4E693B]/20 border border-[#8EB264]/30 rounded-sm text-center">
+        <p class="font-serif text-xl sm:text-2xl text-[#E2C9A5] italic mb-3">Crafted with love, attention, and daily care—right from our hands to yours.</p>
+        <a href="shop.html" class="inline-flex items-center gap-2 px-6 py-3 bg-[#4E693B] hover:bg-[#688450] text-[#E2C9A5] text-xs uppercase tracking-widest font-semibold rounded-sm transition">
+          <span>Explore Heirloom Quilts</span>
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+    `,
+    tags: ["FindingBelonging", "SelfLove", "EmotionalWellness", "January2027", "IntentionalLiving", "PurreinsFrequency"]
+  },
+  {
+    id: "blog-22-fasting-new-moon",
+    title: "Is fasting good for you?",
+    category: "Wellness & Ancient Rhythms",
+    date: "Dec 31, 2026",
+    publishAt: "2026-12-31T04:45:00+05:30",
+    readTime: "3 min read",
+    author: "Purreins Frequency",
+    image: "assets/images/blog22_fasting_new_moon.jpg",
+    url: "journal-22-is-fasting-good-for-you.html",
+    excerpt: "Fasting started around the new moon as an unintentional pause between hunts—today it’s less a must-do rule and more a way to listen closely to your own body.",
+    content: `
+      <p class="text-base sm:text-lg text-[#E2C9A5] font-normal leading-relaxed mb-4">Among many serious meditators and yogis, fasting is one of the fundamentals of the regular practices, so why do they do it?</p>
+      <p class="mb-4">In the ancient times, when humans went out to hunt and bring home food, they would keep it stored for as long as it lasted and until the next available hunt, there was nothing to do but wait, and the only immediate consumption available was water, fermented and stored beverages. This was the pattern humans followed for a long time—it was completely unintentional and an out-of-choice occurrence. It so happened that around the times of new moon, nature wouldn’t be as active and moving around, so the hunt was naturally hard and needed external light, fire, effort. As with the energy naturally low around this time, no one chose to go out and hunt during those times, leading to a fast.</p>
+      <p class="mb-4">This slowly turned into a pattern of ritual and the adaptation of “fasting” became a yogic thing and now sits at a must-do rather than choice, claiming things like cleansing the body, detoxing the gut and anything else that sounds irrelevant to the current world of instant availability of every kind of food and comfort.</p>
+      <div class="py-3 my-6 pl-5 border-l-2 border-[#D6AB66]/60">
+        <p class="font-serif text-xl sm:text-2xl text-[#D6AB66] italic leading-relaxed">“Fasting however does cleanse the gut, but that differs from body to body and when you pay enough attention to the body, you can know when that is—which is where practices like yoga and meditation come in, just as a tool to get to know yourself better.”</p>
+      </div>
+      <div class="my-6 p-6 bg-[#4E693B]/20 border border-[#8EB264]/30 rounded-sm text-center">
+        <p class="font-serif text-xl sm:text-2xl text-[#E2C9A5] italic mb-3">Honest rhythms, real nourishment, and listening to your own body.</p>
+        <a href="shop.html" class="inline-flex items-center gap-2 px-6 py-3 bg-[#4E693B] hover:bg-[#688450] text-[#E2C9A5] text-xs uppercase tracking-widest font-semibold rounded-sm transition">
+          <span>Visit Farm Store</span>
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+    `,
+    tags: ["NewMoonIntentions", "FastingLifestyle", "GutReset", "IntentionalLiving", "SlowLiving", "PurreinsFrequency"]
+  },
   {
     id: "blog-21-wealthy-dont-choose",
     title: "The wealthy don’t choose immediately",
