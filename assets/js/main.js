@@ -578,7 +578,7 @@ function selectModalColorway(productId, colorwayId) {
   const cwName = (isDe && cw.name_de) ? cw.name_de : cw.name;
   const cwMotif = (isDe && cw.motif_de) ? cw.motif_de : cw.motif;
 
-  product.image = `${cw.image}?v=20261228_v11`;
+  product.image = `${cw.image}?v=20261228_v12`;
   product.badge = isThrow ? `${cw.name} • ${cw.motif} Print` : `${cw.name} • Solid Quilt`;
   if (isDe) {
     product.badge_de = isThrow ? `${cwName} • ${cwMotif}-Druck` : `${cwName} • Steppdecke`;
