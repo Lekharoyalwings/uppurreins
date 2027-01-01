@@ -26,8 +26,20 @@
   </url>
   <url>
     <loc>https://uppurreins.com/blog</loc>
-    <lastmod>2027-01-02</lastmod>
+    <lastmod>2027-01-04</lastmod>
     <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://uppurreins.com/journal-26-do-ev-cars-and-bikes-save-the-fuel-emission</loc>
+    <lastmod>2027-01-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://uppurreins.com/journal-25-equality-cannot-exist</loc>
+    <lastmod>2027-01-03</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>

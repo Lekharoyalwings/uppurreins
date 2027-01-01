@@ -444,6 +444,64 @@ const FARM_VISITS = [
 
 const ALL_BLOG_DISPATCHES = [
   {
+    id: "blog-26-ev-fuel-emission",
+    title: "Do EV cars and bikes save the fuel emission?",
+    category: "Sustainability & Realism",
+    date: "Jan 4, 2027",
+    publishAt: "2027-01-04T04:45:00+05:30",
+    readTime: "3 min read",
+    author: "Purreins Frequency",
+    image: "assets/images/blog26_ev_fuel_emission.jpg",
+    url: "journal-26-do-ev-cars-and-bikes-save-the-fuel-emission.html",
+    excerpt: "Green lies state that EVs save the planet—but electricity is manmade, and its emissions require manmade solutions they don’t actually build.",
+    content: `
+      <p class="text-base sm:text-lg text-[#E2C9A5] font-normal leading-relaxed mb-4">We must understand that the purpose of any vehicle is simply transportation—that is its primary function, and we can maybe add in some comforts and make them customized to our various indoor needs.</p>
+      <p class="mb-4">Now these comforts came at a very heavy cost on the livestock and were incredibly time-consuming. So humans came up with a solution, and turned underground resource into fuel that fired engines, that regardless of the weight of comforts inside, could be very time-efficient. As this multiplied, the pollution that came with it also multiplied, but since this is from nature earth itself, it does not cause as big a harm as portrayed. The earth is very much capable of healing and cleansing itself.</p>
+      <p class="mb-4">Now, the green lies state that use of EV saves the planet. Well it actually does the opposite and benefits only the producers of EV.</p>
+      <div class="py-3 my-6 pl-5 border-l-2 border-[#D6AB66]/60">
+        <p class="font-serif text-xl sm:text-2xl text-[#D6AB66] italic leading-relaxed">“Why? Because electricity is manmade and the emissions, consequences coming from such inventions require manmade solutions—but they don’t make the solutions, do they?”</p>
+      </div>
+      <p class="mb-4">EV is a big battery and when a vehicle runs for hours, heats up, and has limited ventilation, you know what’s next.</p>
+      <div class="my-6 p-6 bg-[#4E693B]/20 border border-[#8EB264]/30 rounded-sm text-center">
+        <p class="font-serif text-xl sm:text-2xl text-[#E2C9A5] italic mb-3">Zero greenwashing, honest materials, and earth-first living.</p>
+        <a href="shop.html" class="inline-flex items-center gap-2 px-6 py-3 bg-[#4E693B] hover:bg-[#688450] text-[#E2C9A5] text-xs uppercase tracking-widest font-semibold rounded-sm transition">
+          <span>Visit Farm Store</span>
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+    `,
+    tags: ["Greenwashing", "ElectricVehicles", "EVdebate", "ClimateRealism", "SustainableLiving", "PurreinsFrequency"]
+  },
+  {
+    id: "blog-25-equality-cannot-exist",
+    title: "Equality cannot exist",
+    category: "Nature & Perspective",
+    date: "Jan 3, 2027",
+    publishAt: "2027-01-03T04:45:00+05:30",
+    readTime: "2 min read",
+    author: "Purreins Frequency",
+    image: "assets/images/blog25_equality_cannot_exist.jpg",
+    url: "journal-25-equality-cannot-exist.html",
+    excerpt: "The point of different genders and different species is the difference itself—meant to be identified, respected, and honoured, not flattened by institutions.",
+    content: `
+      <p class="text-base sm:text-lg text-[#E2C9A5] font-normal leading-relaxed mb-4">Women are as equal as men, they deserve the same rights and the same pay grade, they need freedom to be whatever they want to be.</p>
+      <p class="font-serif text-xl sm:text-2xl text-[#E2C9A5] italic mb-4">No.</p>
+      <p class="mb-4">Equality cannot exist. Not between man and woman, not between human and wild, not between anything here. Because the point of different genders and different species is the darn difference itself. It’s supposed to be identified, respected and honoured. Not let some unethical institutions define the roles that each individual does, because there are no similar grounds for comparison.</p>
+      <div class="py-3 my-6 pl-5 border-l-2 border-[#D6AB66]/60">
+        <p class="font-serif text-xl sm:text-2xl text-[#D6AB66] italic leading-relaxed">“Only a mother can give birth, a father cannot take that responsibility so the mother gets some time to do the deadlifting to fix a door frame—parallelly only an elephant can roll up heavy logs, an eagle cannot do that so the elephant gets some time in the sky.”</p>
+      </div>
+      <p class="mb-4">It’s basic biological and chemical difference that is as obvious as they arrive.</p>
+      <div class="my-6 p-6 bg-[#4E693B]/20 border border-[#8EB264]/30 rounded-sm text-center">
+        <p class="font-serif text-xl sm:text-2xl text-[#E2C9A5] italic mb-3">Honoring distinct natural design, honest materials, and real craft.</p>
+        <a href="shop.html" class="inline-flex items-center gap-2 px-6 py-3 bg-[#4E693B] hover:bg-[#688450] text-[#E2C9A5] text-xs uppercase tracking-widest font-semibold rounded-sm transition">
+          <span>Visit Farm Store</span>
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+    `,
+    tags: ["NaturalLiving", "SlowLiving", "Perspective", "BackToNature", "January2027", "PurreinsFrequency"]
+  },
+  {
     id: "blog-24-eating-only-veggies",
     title: "Should we all be eating only veggies to save planet earth?",
     category: "Real Food & Nature",
