@@ -444,6 +444,35 @@ const FARM_VISITS = [
 
 const ALL_BLOG_DISPATCHES = [
   {
+    id: "blog-24-eating-only-veggies",
+    title: "Should we all be eating only veggies to save planet earth?",
+    category: "Real Food & Nature",
+    date: "Jan 2, 2027",
+    publishAt: "2027-01-02T04:45:00+05:30",
+    readTime: "3 min read",
+    author: "Purreins Frequency",
+    image: "assets/images/blog24_eating_only_veggies.jpg",
+    url: "journal-24-should-we-all-be-eating-only-veggies-to-save-planet-earth.html",
+    excerpt: "Being human doesn’t mean you set nature’s rules—don’t let others decide what goes on your plate. You and your body know what’s needed; just have the courage to provide it.",
+    content: `
+      <p class="text-base sm:text-lg text-[#E2C9A5] font-normal leading-relaxed mb-4">As cavemen, as survivors, as humans, we hunted and stored food for days, and this food was all that provided us proteins, vitamins, carbs—and to digest these multi-nutrients, we ate plants, fruits and fibrous veggies.</p>
+      <p class="mb-4">Somewhere in the transformation and evolution, people forgot the importance of eating right food and switched to commercial supplements and capsules. Along with these green lies of somehow saving the planet by not eating meat because everyone deserves to be alive.</p>
+      <p class="mb-4">I mean yeah, we all do deserve to be alive. But nature does not work like that, and the proof of that is the wild. In the wild, you see a mother lion adopt and care for a baby deer, but in the same wild you see a mother lion hunt down a bunch of grown deer to feed her own cubs. So which of this is the right way to live on this planet? Well, turns out the wild doesn’t know. They as animals have hunger, but also have emotions and values.</p>
+      <p class="mb-4">Being human does not mean you set the rules—it only means being human. You can train your dogs to play and keep away from your livestock on the farm, but the second you aren’t around, the instinct and hunger kick in and it’s a whole scene in your very own space.</p>
+      <div class="py-3 my-6 pl-5 border-l-2 border-[#D6AB66]/60">
+        <p class="font-serif text-xl sm:text-2xl text-[#D6AB66] italic leading-relaxed">“The conclusion is, don’t let others decide for you—you and your body very well know what’s needed, you just have to have the courage to provide it and not question the whys or hows. That’s nature for you.”</p>
+      </div>
+      <div class="my-6 p-6 bg-[#4E693B]/20 border border-[#8EB264]/30 rounded-sm text-center">
+        <p class="font-serif text-xl sm:text-2xl text-[#E2C9A5] italic mb-3">Honest ingredients, real rhythms, and zero greenwashing.</p>
+        <a href="shop.html" class="inline-flex items-center gap-2 px-6 py-3 bg-[#4E693B] hover:bg-[#688450] text-[#E2C9A5] text-xs uppercase tracking-widest font-semibold rounded-sm transition">
+          <span>Visit Farm Store</span>
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+    `,
+    tags: ["RealFood", "IntuitiveEating", "PrimalNutrition", "WholeFoods", "FoodFreedom", "PurreinsFrequency"]
+  },
+  {
     id: "blog-23-love-ultimate-need",
     title: "Is love the ultimate need?",
     category: "Belonging & Reflection",

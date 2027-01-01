@@ -26,8 +26,14 @@
   </url>
   <url>
     <loc>https://uppurreins.com/blog</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://uppurreins.com/journal-24-should-we-all-be-eating-only-veggies-to-save-planet-earth</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
