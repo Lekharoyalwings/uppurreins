@@ -444,6 +444,35 @@ const FARM_VISITS = [
 
 const ALL_BLOG_DISPATCHES = [
   {
+    id: "blog-27-can-ai-be-dangerous",
+    title: "Can AI be dangerous?",
+    category: "AI & Responsibility",
+    date: "Jan 5, 2027",
+    publishAt: "2027-01-05T04:45:00+05:30",
+    readTime: "2 min read",
+    author: "Purreins Frequency",
+    image: "assets/images/blog27_can_ai_be_dangerous.jpg",
+    url: "journal-27-can-ai-be-dangerous.html",
+    excerpt: "Asking if AI can be dangerous is the same as asking if a child can be—it depends on the rules, values, and boundaries set by the user.",
+    content: `
+      <p class="text-base sm:text-lg text-[#E2C9A5] font-normal leading-relaxed mb-4">This is same as asking if a child can be dangerous.</p>
+      <p class="mb-4">I mean, yeah it can be dangerous, depending on the dangers it has been exposed to and the dangers it has witnessed. Who’s cause of that? The parents? The school? The babysitters?</p>
+      <p class="mb-4">That’s the same case with AI—a well-listed set of rules and values will lead the AI to access and use data, as per the requirements of the user. But when the user fails to set specific rules and restrict access, as obvious as it seems, AI is going to go out there and access everything that it probably shouldn’t and use—worst case, use it against the user themselves.</p>
+      <div class="py-3 my-6 pl-5 border-l-2 border-[#D6AB66]/60">
+        <p class="font-serif text-xl sm:text-2xl text-[#D6AB66] italic leading-relaxed">“Every creation has its pros and cons—it’s up to the user to use them creations correctly and also is the responsibility of the user to protect themselves from the misuse of the creation.”</p>
+      </div>
+      <p class="mb-4">It really is that simple. Yes.</p>
+      <div class="my-6 p-6 bg-[#4E693B]/20 border border-[#8EB264]/30 rounded-sm text-center">
+        <p class="font-serif text-xl sm:text-2xl text-[#E2C9A5] italic mb-3">Grounded living, clear boundaries, and honest craft.</p>
+        <a href="shop.html" class="inline-flex items-center gap-2 px-6 py-3 bg-[#4E693B] hover:bg-[#688450] text-[#E2C9A5] text-xs uppercase tracking-widest font-semibold rounded-sm transition">
+          <span>Visit Farm Store</span>
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+    `,
+    tags: ["ResponsibleAI", "AIEthics", "AISafety", "HumanFirst", "TechTrends2027", "PurreinsFrequency"]
+  },
+  {
     id: "blog-26-ev-fuel-emission",
     title: "Do EV cars and bikes save the fuel emission?",
     category: "Sustainability & Realism",
